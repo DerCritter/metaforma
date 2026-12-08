@@ -1,251 +1,101 @@
-import React, { useState, useEffect } from 'react';
-import { Routes, Route, useLocation, useNavigate, Navigate } from 'react-router-dom';
-import { AppSection, Project } from './types';
-import { Navbar } from './components/Navbar';
-import { Hero } from './components/Hero';
-import { Services } from './components/Services';
-import { Portfolio, getArchitectureProjects } from './components/Portfolio';
-import { ServiceHighlights } from './components/ServiceHighlights';
-import { ContactForm } from './components/ContactForm';
+import React, { useEffect } from 'react';
+import { Routes, Route, useLocation } from 'react-router-dom';
+import { SmoothScroll, scrollToTarget } from './components/SmoothScroll';
+import { Language, languageOf } from './translations';
+import { Nav } from './components/Nav';
 import { Footer } from './components/Footer';
-import { ProjectDetail } from './components/ProjectDetail';
-import { TrustedPartners } from './components/TrustedPartners';
-import { Expertise } from './components/Expertise';
-import { ArticleLayout } from './components/ArticleLayout';
-import { Language } from './translations';
-import { SEOHelmet } from './components/SEOHelmet';
+import { BackToTop } from './components/BackToTop';
+import { Home } from './components/Home';
+import { ProjectPage } from './components/ProjectPage';
+import { ProjectsIndex } from './components/Projects';
+import { JournalIndex, ArticlePage } from './components/Journal';
+import { ContactPage } from './components/ContactPage';
 import { ImprintDSGVO } from './components/ImprintDSGVO';
+import { NotFound } from './components/NotFound';
+import { Seo } from './components/Seo';
 import { CookieConsent } from './components/CookieConsent';
 import { GA4Tracker } from './components/GA4Tracker';
 
-const App: React.FC = () => {
-  const location = useLocation();
-  const navigate = useNavigate();
-
-  const [activeSection, setActiveSection] = useState<AppSection>(AppSection.HOME);
-  const [selectedProject, setSelectedProject] = useState<Project | null>(null);
-  const [isDark, setIsDark] = useState(true);
-
-  // Auto-redirect based on browser language for the very first visit to root
-  useEffect(() => {
-    const pref = localStorage.getItem('metaforma_lang_pref');
-    // We only auto-redirect if NO preference exists yet and we are at the root
-    if (!pref && location.pathname === '/') {
-        const userLan = navigator.language || (navigator as any).userLanguage;
-        if (userLan && userLan.toLowerCase().startsWith('de')) {
-            // Set the preference to 'de' and go there
-            localStorage.setItem('metaforma_lang_pref', 'de');
-            navigate('/de');
-        } else {
-            // Otherwise, we consider 'en' the preference by default
-            localStorage.setItem('metaforma_lang_pref', 'en');
-        }
-    }
-  }, []);
-  // Determine language based on URL path instead of just browser language
-  const isDe = location.pathname.startsWith('/de');
-  const language: Language = isDe ? 'de' : 'en';
-
-  const handleSetLanguage = (newLang: Language) => {
-    // Store user preference to avoid unwanted redirects
-    localStorage.setItem('metaforma_lang_pref', newLang);
-
-    // Navigate strictly matching the domain roots
-    if (newLang === 'de' && !isDe) {
-      if (location.pathname === '/') navigate('/de');
-      else navigate(`/de${location.pathname}`);
-    } else if (newLang === 'en' && isDe) {
-      const newPath = location.pathname.replace(/^\/de/, '');
-      navigate(newPath === '' ? '/' : newPath);
-    }
-  };
-
-  const handleSelectProject = (projectId: string) => {
-    const project = getArchitectureProjects(language).find(p => p.id === projectId);
-    if (project) {
-      setSelectedProject(project);
-    }
-  };
-
-  const handleNavigate = (section: AppSection | string, projectId?: string) => {
-    const isCustomScrollId = !Object.values(AppSection).includes(section as AppSection);
-    
-    // Check if we are not on the home page (where sections reside)
-    const isHomePage = location.pathname === '/' || location.pathname === '/de' || location.pathname === '/de/';
-
-    if (!isHomePage && (section === AppSection.HOME || section === AppSection.SERVICES || section === AppSection.PHILOSOPHY || section === AppSection.ARCHITECTURE || isCustomScrollId)) {
-        // We aren't on Home, so we must route there first
-        navigate(isDe ? `/de` : `/`);
-        
-        if (section === AppSection.ARCHITECTURE) {
-          setActiveSection(AppSection.ARCHITECTURE);
-        }
-
-        // Note: Actual scrolling to fragment needs an effect tracking location changes, or we use a small timeout
-        setTimeout(() => {
-          if (isCustomScrollId) {
-             const el = document.getElementById(section);
-             if (el) el.scrollIntoView({ behavior: 'smooth' });
-          } else {
-             window.scrollTo({ top: 0, behavior: 'smooth' });
-          }
-        }, 300);
-        return;
-    }
-
-    if (isCustomScrollId) {
-      const el = document.getElementById(section);
-      if (el) el.scrollIntoView({ behavior: 'smooth' });
-      return;
-    }
-
-    if (projectId) {
-      handleSelectProject(projectId);
-      if (activeSection === AppSection.HOME) return;
-    }
-
-    if (section === AppSection.SERVICES || section === AppSection.PHILOSOPHY) {
-      if (activeSection === AppSection.ARCHITECTURE) {
-        // We are in Portfolio, but want a Home section. 
-        // We must switch to HOME first so the items are rendered in the DOM.
-        setActiveSection(AppSection.HOME);
-        setTimeout(() => {
-          const id = section === AppSection.SERVICES ? 'services-section' : 'philosophy-section';
-          const el = document.getElementById(id);
-          if (el) el.scrollIntoView({ behavior: 'smooth' });
-        }, 100);
-        return;
-      }
-      const id = section === AppSection.SERVICES ? 'services-section' : 'philosophy-section';
-      const el = document.getElementById(id);
-      if (el) el.scrollIntoView({ behavior: 'smooth' });
-      return;
-    }
-
-    if (section === AppSection.HOME) {
-        setActiveSection(AppSection.HOME);
-        navigate(isDe ? '/de' : '/');
-    } else if (section === AppSection.CONTACT_FORM || section === AppSection.AI_CONSULTANT) {
-        navigate(isDe ? '/de/contact' : '/contact');
-        setActiveSection(section as AppSection);
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-        return;
-    } else if (section === AppSection.BLOG) {
-        // Navigate to the blog index page instead of a hardcoded article
-        navigate(isDe ? '/de/blog' : '/blog');
-        setActiveSection(AppSection.BLOG);
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-        return;
-    }
-
-    setActiveSection(section as AppSection);
-    setSelectedProject(null);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
-
-  useEffect(() => {
-    document.body.style.backgroundColor = isDark ? '#030303' : '#ffffff';
-  }, [isDark]);
-
-  // Sync active section natively based on route
-  useEffect(() => {
-      if (location.pathname.includes('impressum') || location.pathname.includes('datenschutz') || location.pathname.includes('privacy')) {
-          setActiveSection(null as any); // Disable native UI sections while on DSGVO
-      } else if (location.pathname.includes('contact')) {
-          setActiveSection(AppSection.CONTACT_FORM);
-      } else if (activeSection === null) {
-          setActiveSection(AppSection.HOME);
-      }
-  }, [location.pathname]);
-
-  const homeComponent = (
-    <div className="animate-in fade-in duration-1000">
-        <Hero
-            onExplore={() => handleNavigate(AppSection.CONTACT_FORM)}
-            isDark={isDark}
-            language={language}
-        />
-        <ServiceHighlights isDark={isDark} onNavigate={handleNavigate} language={language} />
-        <Services
-            onNavigate={handleNavigate}
-            isDark={isDark}
-            language={language}
-        />
-        <Expertise isDark={isDark} language={language} />
-    </div>
+const Legal: React.FC<{ language: Language; path: string; type: 'impressum' | 'privacy' }> = ({ language, path, type }) => {
+  const title = type === 'impressum'
+    ? { en: 'Imprint — Metaforma', de: 'Impressum — Metaforma', es: 'Aviso legal — Metaforma' }[language]
+    : { en: 'Privacy policy — Metaforma', de: 'Datenschutzerklärung — Metaforma', es: 'Política de privacidad — Metaforma' }[language];
+  return (
+    <>
+      <Seo language={language} path={path} title={title} description={title} />
+      <ImprintDSGVO language={language} type={type} />
+    </>
   );
+};
+
+/** Scroll to the top on page change, or to the #anchor when one is given. */
+const ScrollManager: React.FC = () => {
+  const { pathname, hash } = useLocation();
+  useEffect(() => {
+    if (hash) {
+      const id = decodeURIComponent(hash.slice(1));
+      const t = window.setTimeout(() => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        scrollToTarget(el);
+      }, 60);
+      return () => window.clearTimeout(t);
+    }
+    scrollToTarget(0, true);
+  }, [pathname, hash]);
+  return null;
+};
+
+const App: React.FC = () => {
+  const { pathname } = useLocation();
+  const language: Language = languageOf(pathname);
+  const p = { language, path: pathname };
+
+  // Pages that end with the dark inquiry block get a dark footer to continue it.
+  const darkFooter = !/\/(impressum|privacy|datenschutz|aviso-legal|privacidad)$/.test(pathname);
 
   return (
-    <div className={`min-h-screen flex flex-col transition-colors duration-1000 relative ${isDark ? 'text-white' : 'text-black'}`}>
-      <SEOHelmet language={language} path={location.pathname} />
-      <GA4Tracker measurementId="G-WB3LQRQM78" />
-      
-      <Navbar
-        activeSection={activeSection}
-        setActiveSection={(section) => handleNavigate(section)}
-        isDark={isDark}
-        setIsDark={setIsDark}
-        language={language}
-        setLanguage={handleSetLanguage}
-      />
-
-      <main className="flex-grow">
+    <>
+      <SmoothScroll />
+      <ScrollManager />
+      <GA4Tracker />
+      <Nav language={language} />
+      <main id="main">
         <Routes>
-            {/* Root English */}
-            <Route path="/" element={activeSection === AppSection.ARCHITECTURE ? (
-              <Portfolio
-                category="architecture"
-                onSelectProject={setSelectedProject}
-                isDark={isDark}
-                language={language}
-              />
-            ) : homeComponent} />
-            <Route path="/contact" element={<ContactForm isDark={isDark} language={language} />} />
-            <Route path="/impressum" element={<ImprintDSGVO isDark={isDark} language={language} type="impressum" />} />
-            <Route path="/privacy" element={<ImprintDSGVO isDark={isDark} language={language} type="privacy" />} />
-            <Route path="/blog" element={<ArticleLayout isDark={isDark} language={language} />} />
-            <Route path="/blog/:slug" element={<ArticleLayout isDark={isDark} language={language} />} />
+          <Route path="/" element={<Home {...p} />} />
+          <Route path="/projects" element={<ProjectsIndex {...p} />} />
+          <Route path="/projects/:slug" element={<ProjectPage {...p} />} />
+          <Route path="/blog" element={<JournalIndex {...p} />} />
+          <Route path="/blog/:slug" element={<ArticlePage {...p} />} />
+          <Route path="/contact" element={<ContactPage {...p} />} />
+          <Route path="/impressum" element={<Legal {...p} type="impressum" />} />
+          <Route path="/privacy" element={<Legal {...p} type="privacy" />} />
 
-            {/* Root German */}
-            <Route path="/de" element={activeSection === AppSection.ARCHITECTURE ? (
-              <Portfolio
-                category="architecture"
-                onSelectProject={setSelectedProject}
-                isDark={isDark}
-                language={language}
-              />
-            ) : homeComponent} />
-            <Route path="/de/contact" element={<ContactForm isDark={isDark} language={language} />} />
-            <Route path="/de/impressum" element={<ImprintDSGVO isDark={isDark} language={language} type="impressum" />} />
-            <Route path="/de/datenschutz" element={<ImprintDSGVO isDark={isDark} language={language} type="privacy" />} />
-            <Route path="/de/blog" element={<ArticleLayout isDark={isDark} language={language} />} />
-            <Route path="/de/blog/:slug" element={<ArticleLayout isDark={isDark} language={language} />} />
+          <Route path="/de" element={<Home {...p} />} />
+          <Route path="/de/projekte" element={<ProjectsIndex {...p} />} />
+          <Route path="/de/projekte/:slug" element={<ProjectPage {...p} />} />
+          <Route path="/de/blog" element={<JournalIndex {...p} />} />
+          <Route path="/de/blog/:slug" element={<ArticlePage {...p} />} />
+          <Route path="/de/contact" element={<ContactPage {...p} />} />
+          <Route path="/de/impressum" element={<Legal {...p} type="impressum" />} />
+          <Route path="/de/datenschutz" element={<Legal {...p} type="privacy" />} />
 
-            {/* Fallback */}
-            <Route path="*" element={<Navigate to="/" replace />} />
+          <Route path="/es" element={<Home {...p} />} />
+          <Route path="/es/proyectos" element={<ProjectsIndex {...p} />} />
+          <Route path="/es/proyectos/:slug" element={<ProjectPage {...p} />} />
+          <Route path="/es/blog" element={<JournalIndex {...p} />} />
+          <Route path="/es/blog/:slug" element={<ArticlePage {...p} />} />
+          <Route path="/es/contacto" element={<ContactPage {...p} />} />
+          <Route path="/es/aviso-legal" element={<Legal {...p} type="impressum" />} />
+          <Route path="/es/privacidad" element={<Legal {...p} type="privacy" />} />
+
+          <Route path="*" element={<NotFound {...p} />} />
         </Routes>
-
-        {/* Keeping Portfolio modal alive if requested outside of direct routing for SPA fluidness */}
       </main>
-
-      {selectedProject && (
-        <ProjectDetail
-          project={selectedProject}
-          onClose={() => setSelectedProject(null)}
-          language={language}
-        />
-      )}
-
-      <TrustedPartners isDark={isDark} language={language} />
-      
-      <CookieConsent isDark={isDark} language={language} />
-      
-      <Footer
-        setActiveSection={(section) => handleNavigate(section)}
-        isDark={isDark}
-        language={language}
-      />
-    </div>
+      <Footer language={language} dark={darkFooter} />
+      <BackToTop language={language} />
+      <CookieConsent language={language} />
+    </>
   );
 };
 

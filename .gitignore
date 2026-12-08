@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Media originals (full-resolution sources). Web versions are generated into public/media by `npm run media`.
+/media/
+
+# Web versions of the media live on Cloudflare R2 (npm run media:upload), not in git.
+/public/media/
+.impeccable/review/

@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-10-15T12:00:00Z",
+  "title": "Design System: Metaforma",
+  "extensions": {
+    "colorMeta": {
+      "accent": {
+        "role": "primary",
+        "displayName": "Metaforma Red",
+        "canonical": "oklch(61.0% 0.202 34.4)",
+        "tonalRamp": [
+          "#340000",
+          "#5e0000",
+          "#8b0000",
+          "#b30000",
+          "#db3b10",
+          "#ff633d",
+          "#ff9473",
+          "#ffc8a9"
+        ]
+      },
+      "accent-ink": {
+        "role": "primary",
+        "displayName": "Fired Red",
+        "canonical": "oklch(52.0% 0.176 34.4)",
+        "tonalRamp": [
+          "#310000",
+          "#590000",
+          "#840000",
+          "#aa2300",
+          "#d04a2b",
+          "#f86e4e",
+          "#ff9b7d",
+          "#ffcdb1"
+        ]
+      },
+      "on-accent": {
+        "role": "primary",
+        "displayName": "Accent White",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#7d7d7d",
+          "#9e9e9e",
+          "#c4c4c4",
+          "#eeeeee"
+        ]
+      },
+      "bone": {
+        "role": "neutral",
+        "displayName": "Bone",
+        "canonical": "oklch(95.6% 0.009 84.6)",
+        "tonalRamp": [
+          "#0d0b07",
+          "#26241f",
+          "#423f3b",
+          "#605d58",
+          "#807d78",
+          "#a19e98",
+          "#c7c4be",
+          "#f1eee8"
+        ]
+      },
+      "bone-deep": {
+        "role": "neutral",
+        "displayName": "Bone Shadow",
+        "canonical": "oklch(92.0% 0.014 84.6)",
+        "tonalRamp": [
+          "#0e0b05",
+          "#27241c",
+          "#433f37",
+          "#615d55",
+          "#817d74",
+          "#a39e95",
+          "#c8c4ba",
+          "#f3eee4"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(19.2% 0.004 84.6)",
+        "tonalRamp": [
+          "#0c0b09",
+          "#252422",
+          "#41403d",
+          "#5f5d5b",
+          "#7e7d7a",
+          "#a09e9b",
+          "#c5c4c1",
+          "#f0eeeb"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "oklch(39.9% 0.011 84.6)",
+        "tonalRamp": [
+          "#0d0b06",
+          "#26241e",
+          "#423f39",
+          "#605d57",
+          "#807d76",
+          "#a19e97",
+          "#c7c4bc",
+          "#f2eee7"
+        ]
+      },
+      "mute": {
+        "role": "neutral",
+        "displayName": "Warm Grey",
+        "canonical": "oklch(52.6% 0.015 82.4)",
+        "tonalRamp": [
+          "#0e0b05",
+          "#28231c",
+          "#443f37",
+          "#625d54",
+          "#827d73",
+          "#a39e94",
+          "#c9c3b9",
+          "#f4eee3"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(19.2% 0.004 84.6 / 0.16)"
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Strong Hairline",
+        "canonical": "oklch(19.2% 0.004 84.6 / 0.55)"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline and page titles; one per page."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section and article titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project names, process steps, services, journal posts."
+      },
+      "title-sm": {
+        "displayName": "Title Small",
+        "purpose": "Serif list type: FAQ questions, client names, uses list, direct email."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "One-line subcopy beside a headline, max 34ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default reading text, Graphite, max 58ch."
+      },
+      "body-prose": {
+        "displayName": "Prose",
+        "purpose": "Journal article paragraphs."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase captions, image tags, metadata, field keys. Never an eyebrow."
+      }
+    },
+    "shadows": [
+      {
+        "name": "knob-halo",
+        "value": "0 0 0 6px color-mix(in srgb, #e2431b 22%, transparent)",
+        "purpose": "Unblurred tinted ring around the reveal knob only; the system is otherwise shadowless."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "The single easing curve for every transition and entrance."
+      },
+      {
+        "name": "slow",
+        "value": "900ms",
+        "purpose": "Image crossfades: process stage looks, lookbook hover to before image."
+      },
+      {
+        "name": "reveal-intro",
+        "value": "1600ms",
+        "purpose": "One-time sweep of the hero reveal line from right to 52%, 500ms after 40% visibility."
+      },
+      {
+        "name": "rise",
+        "value": "1100ms, stagger 120ms",
+        "purpose": "Hero entrance: fade up 18px for stage, headline, side column."
+      },
+      {
+        "name": "hover",
+        "value": "300ms",
+        "purpose": "Button fill, arrow nudge (4px), FAQ toggle rotation, colour shifts."
+      },
+      {
+        "name": "image-zoom",
+        "value": "1600–2400ms",
+        "purpose": "Slow scale 1.015–1.03 on image hover and process stage settle."
+      },
+      {
+        "name": "sheet",
+        "value": "400ms",
+        "purpose": "Mobile menu sheet fade."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "All transitions and animations cut; reveal starts at 50% without sweep; smooth scroll off."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "collapse",
+        "value": "900px"
+      },
+      {
+        "name": "index",
+        "value": "800px"
+      },
+      {
+        "name": "posts",
+        "value": "700px"
+      },
+      {
+        "name": "form",
+        "value": "600px"
+      },
+      {
+        "name": "footer",
+        "value": "560px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The single red action per view: Projekt anfragen / send inquiry.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">Projekt anfragen <svg width=\"18\" height=\"10\" viewBox=\"0 0 18 10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\" aria-hidden=\"true\"><path d=\"M0 5h17M12.5 0.5 17 5l-4.5 4.5\"/></svg></a>",
+      "css": ".ds-btn { display:inline-flex; align-items:center; justify-content:space-between; gap:28px; min-height:52px; padding:0 22px; border:1px solid var(--accent); border-radius:0; font-family:var(--sans); font-size:15px; font-weight:500; letter-spacing:0.01em; text-decoration:none; cursor:pointer; transition:background 300ms var(--ease), border-color 300ms var(--ease); } .ds-btn svg { transition:transform 300ms var(--ease); } .ds-btn:hover svg { transform:translateX(4px); } .ds-btn:focus-visible { outline:2px solid var(--accent); outline-offset:3px; } .ds-btn-primary { background:var(--accent); color:#fff; } .ds-btn-primary:hover { background:var(--ink); border-color:var(--ink); color:var(--bone); }"
+    },
+    {
+      "name": "Inverse Button",
+      "kind": "button",
+      "refersTo": "button-inverse",
+      "description": "Submit button on the ink inquiry panel; turns red on hover.",
+      "html": "<div style=\"background:#151412;padding:24px\"><button class=\"ds-btn ds-btn-inverse\">Send inquiry <svg width=\"18\" height=\"10\" viewBox=\"0 0 18 10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\" aria-hidden=\"true\"><path d=\"M0 5h17M12.5 0.5 17 5l-4.5 4.5\"/></svg></button></div>",
+      "css": ".ds-btn { display:inline-flex; align-items:center; justify-content:space-between; gap:28px; min-height:52px; padding:0 22px; border:1px solid var(--accent); border-radius:0; font-family:var(--sans); font-size:15px; font-weight:500; letter-spacing:0.01em; text-decoration:none; cursor:pointer; transition:background 300ms var(--ease), border-color 300ms var(--ease); } .ds-btn svg { transition:transform 300ms var(--ease); } .ds-btn:hover svg { transform:translateX(4px); } .ds-btn:focus-visible { outline:2px solid var(--accent); outline-offset:3px; } .ds-btn-inverse { background:var(--bone); color:var(--ink); border-color:var(--bone); } .ds-btn-inverse:hover { background:var(--accent); border-color:var(--accent); color:#fff; }"
+    },
+    {
+      "name": "Underline Link",
+      "kind": "custom",
+      "refersTo": "link-underline",
+      "description": "Secondary action: hairline underline that retracts on hover.",
+      "html": "<a class=\"ds-link\" href=\"#\">View project <svg width=\"18\" height=\"10\" viewBox=\"0 0 18 10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\" aria-hidden=\"true\"><path d=\"M0 5h17M12.5 0.5 17 5l-4.5 4.5\"/></svg></a>",
+      "css": ".ds-link { display:inline-flex; align-items:center; gap:10px; font-family:var(--sans); font-size:15px; font-weight:500; color:var(--ink); text-decoration:none; background:linear-gradient(currentColor,currentColor) 0 100% / 100% 1px no-repeat; padding-bottom:3px; transition:background-size 400ms var(--ease), color 300ms; } .ds-link:hover { color:var(--accent-ink); background-size:0% 1px; background-position:100% 100%; } .ds-link:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }"
+    },
+    {
+      "name": "Navigation Bar",
+      "kind": "nav",
+      "refersTo": "nav-bar",
+      "description": "Fixed 64px hairline bar on translucent bone.",
+      "html": "<header class=\"ds-nav\"><span class=\"ds-nav-brand\">METAFORMA</span><nav class=\"ds-nav-links\"><a href=\"#\">Projekte</a><a href=\"#\" aria-current=\"page\">Verfahren</a><a href=\"#\">Leistungen</a><a href=\"#\">Journal</a></nav><div class=\"ds-nav-end\"><span class=\"ds-lang\"><a aria-current=\"true\">DE</a><a>EN</a></span><a class=\"ds-nav-cta\" href=\"#\">Projekt anfragen <svg width=\"18\" height=\"10\" viewBox=\"0 0 18 10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\" aria-hidden=\"true\"><path d=\"M0 5h17M12.5 0.5 17 5l-4.5 4.5\"/></svg></a></div></header>",
+      "css": ".ds-nav { height:var(--nav-h); display:grid; grid-template-columns:1fr auto 1fr; align-items:center; padding:0 var(--gutter); background:color-mix(in srgb, var(--bone) 92%, transparent); backdrop-filter:blur(10px); border-bottom:1px solid var(--rule); font-family:var(--sans); color:var(--ink); } .ds-nav-brand { font-weight:600; letter-spacing:0.08em; font-size:15px; } .ds-nav-links { display:flex; gap:clamp(20px,2.6vw,40px); } .ds-nav-links a { font-size:14px; color:var(--ink-2); text-decoration:none; transition:color 200ms; } .ds-nav-links a:hover, .ds-nav-links a[aria-current='page'] { color:var(--ink); } .ds-nav-end { justify-self:end; display:flex; align-items:center; gap:22px; } .ds-lang { display:flex; gap:2px; font-size:13px; } .ds-lang a { color:var(--mute); padding:6px; } .ds-lang a[aria-current='true'] { color:var(--ink); } .ds-nav-cta { display:inline-flex; align-items:center; gap:18px; min-height:38px; padding:0 16px; background:var(--accent); color:#fff; border:1px solid var(--accent); font-size:14px; font-weight:500; text-decoration:none; transition:background 300ms var(--ease); } .ds-nav-cta:hover { background:var(--ink); border-color:var(--ink); color:var(--bone); }"
+    },
+    {
+      "name": "Reveal",
+      "kind": "custom",
+      "refersTo": "reveal-knob",
+      "description": "Signature before/after stage: 1px red line, 44px red knob, bone tags.",
+      "html": "<div class=\"ds-reveal\" style=\"--pos:52%\"><div class=\"ds-reveal-before\"></div><div class=\"ds-reveal-after\"></div><span class=\"ds-reveal-line\"></span><span class=\"ds-reveal-knob\"><svg width=\"20\" height=\"10\" viewBox=\"0 0 20 10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.25\" aria-hidden=\"true\"><path d=\"M5 1 1 5l4 4M15 1l4 4-4 4\"/></svg></span><span class=\"ds-tag ds-tag-before\">Bestand</span><span class=\"ds-tag ds-tag-after\">Visualisierung</span></div>",
+      "css": ".ds-reveal { position:relative; overflow:hidden; aspect-ratio:16/9; background:var(--bone-deep); cursor:ew-resize; } .ds-reveal-before, .ds-reveal-after { position:absolute; inset:0; } .ds-reveal-before { background:linear-gradient(160deg,#8d877c,#5d584f); } .ds-reveal-after { background:linear-gradient(160deg,#d9cfbf,#a89a85); clip-path:inset(0 0 0 var(--pos)); } .ds-reveal-line { position:absolute; top:0; bottom:0; left:var(--pos); width:1px; margin-left:-0.5px; background:var(--accent); } .ds-reveal-knob { position:absolute; top:50%; left:var(--pos); width:44px; height:44px; margin:-22px 0 0 -22px; display:grid; place-items:center; border-radius:50%; background:var(--accent); color:#fff; box-shadow:0 0 0 6px color-mix(in srgb, var(--accent) 22%, transparent); } .ds-tag { position:absolute; bottom:14px; padding:7px 10px; background:var(--bone); color:var(--ink); font-family:var(--sans); font-size:12px; font-weight:500; letter-spacing:0.14em; text-transform:uppercase; } .ds-tag-before { left:14px; } .ds-tag-after { right:14px; } .ds-tag-after::before { content:''; display:inline-block; width:7px; height:7px; background:var(--accent); margin-right:8px; vertical-align:1px; } .ds-reveal:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }"
+    },
+    {
+      "name": "Underline Input",
+      "kind": "input",
+      "refersTo": "input-underline",
+      "description": "Inquiry form field on ink: single bone hairline that turns red on focus.",
+      "html": "<div style=\"background:#151412;padding:24px\"><label class=\"ds-field\"><span>Name</span><input placeholder=\"Ihr Name\"></label></div>",
+      "css": ".ds-field { display:flex; flex-direction:column; gap:8px; font-family:var(--sans); } .ds-field span { font-size:13px; color:rgba(243,240,234,0.7); } .ds-field input { font:inherit; font-size:17px; color:var(--bone); background:transparent; border:0; border-bottom:1px solid rgba(243,240,234,0.35); padding:10px 0; border-radius:0; outline:none; transition:border-color 200ms; } .ds-field input::placeholder { color:rgba(243,240,234,0.35); } .ds-field input:focus { border-color:var(--accent); }"
+    },
+    {
+      "name": "Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Square outline choice chip on the ink inquiry panel.",
+      "html": "<div style=\"background:#151412;padding:24px;display:flex;gap:8px\"><label class=\"ds-chip\"><input type=\"checkbox\" checked><span>Bestand</span></label><label class=\"ds-chip\"><input type=\"checkbox\"><span>Neubau</span></label></div>",
+      "css": ".ds-chip input { position:absolute; opacity:0; } .ds-chip span { display:inline-block; padding:9px 14px; border:1px solid rgba(243,240,234,0.35); color:var(--bone); font-family:var(--sans); font-size:14px; cursor:pointer; transition:all 200ms; } .ds-chip span:hover { border-color:var(--bone); } .ds-chip input:checked + span { background:var(--bone); color:var(--ink); border-color:var(--bone); } .ds-chip input:focus-visible + span { outline:2px solid var(--accent); outline-offset:2px; }"
+    },
+    {
+      "name": "FAQ Row",
+      "kind": "custom",
+      "description": "Hairline-divided serif question with a 1px plus that rotates to a cross.",
+      "html": "<div class=\"ds-faq\"><details open><summary>Was brauchen Sie von uns?</summary><p>Ein Foto des Bestands genügt für den ersten Entwurf.</p></details><details><summary>Wie schnell geht das?</summary><p>Erste Bilder in wenigen Tagen.</p></details></div>",
+      "css": ".ds-faq { border-top:1px solid var(--rule-strong); color:var(--ink); } .ds-faq details { border-bottom:1px solid var(--rule); } .ds-faq summary { list-style:none; cursor:pointer; display:flex; justify-content:space-between; gap:24px; padding:26px 0; font-family:var(--serif); font-weight:300; font-size:clamp(1.35rem,2vw,1.9rem); line-height:1.2; } .ds-faq summary::-webkit-details-marker { display:none; } .ds-faq summary::after { content:''; flex:none; width:14px; height:14px; margin-top:0.45em; background:linear-gradient(var(--ink),var(--ink)) center/100% 1px no-repeat, linear-gradient(var(--ink),var(--ink)) center/1px 100% no-repeat; transition:transform 300ms var(--ease); } .ds-faq details[open] summary::after { transform:rotate(45deg); } .ds-faq summary:focus-visible { outline:2px solid var(--accent); outline-offset:3px; } .ds-faq p { padding:0 0 28px; max-width:62ch; color:var(--ink-2); font-family:var(--sans); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Lookbook on Bone",
+    "overview": "Metaforma shows buildings the way a fashion house shows a collection: one image at a time, large, held long, on a warm bone-white matte ground. The page is quiet so the photograph can carry the argument. The one moment of colour is a single red-orange hairline that divides the existing building (Bestand) from what it becomes (Visualisierung); that line is the brand's mechanism made visible, and every other element defers to it.\n\nThe system is flat, square and linear. Depth comes from photography, never from the interface. Structure is drawn with 1px ink hairlines at two strengths, type does the hierarchy work, and a monumental light serif carries every heading while a spare grotesk handles navigation, labels, data and reading text. Density is low: sections are separated by a fluid 96–200px rhythm, and imagery runs edge-to-edge of the gutter.\n\nThe world deliberately rejects the category default for visualisation studios: dark video hero, orange buttons, stat counters. The site is light, still at rest, and moves only slowly (900ms crossfades, a 1.6s reveal sweep).",
+    "keyCharacteristics": [
+      "Bone ground, warm ink type, one red-orange accent.",
+      "Monumental light serif headings (weight 300), sentence case, tight negative tracking.",
+      "1px hairline rules instead of boxes, cards or shadows.",
+      "Square corners everywhere; the reveal knob is the only circle.",
+      "Full-bleed photography inside a 12-column gutter grid; the before/after reveal line is the signature.",
+      "Slow, eased motion; everything cuts directly under reduced motion."
+    ],
+    "rules": [
+      {
+        "name": "The One Red Line Rule",
+        "body": "Metaforma Red marks the reveal mechanism and the single primary action. Never use it as a fill for sections, cards, icons or decoration; on any viewport, the red should be the line, the knob and at most one button.",
+        "section": "colors"
+      },
+      {
+        "name": "The Red-as-Text Rule",
+        "body": "When red appears as text on bone, use Fired Red, never Metaforma Red.",
+        "section": "colors"
+      },
+      {
+        "name": "The Light Serif Rule",
+        "body": "Every serif heading sits at weight 300 (350 for titles). Never bold the serif; hierarchy comes from size and space.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence-Case Rule",
+        "body": "Headlines are sentence case, never uppercase; uppercase belongs only to the 12px label.",
+        "section": "typography"
+      },
+      {
+        "name": "The Label-Is-Data Rule",
+        "body": "The uppercase label captions an image, names a field, or carries metadata (index, category, location, date). It is never an eyebrow or kicker stacked above a heading.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Paper Rule",
+        "body": "Surfaces never cast shadows. The single exception is the reveal knob's tinted halo, which is a ring, not an elevation.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep the page on Bone and let photographs be the only saturated large areas.",
+      "**Do** reserve Metaforma Red for the reveal line, the knob, one primary button, focus and selection; use Fired Red for red text on bone.",
+      "**Do** set every heading in Noto Serif Display at 300 (350 for titles), sentence case, with negative tracking.",
+      "**Do** separate content with 1px hairlines (Hairline for rows, Strong Hairline to open a block) instead of boxes.",
+      "**Do** keep all corners square; the reveal knob is the only circle.",
+      "**Do** use the uppercase 12px label for captions, metadata and field names.",
+      "**Do** move slowly with the shared ease (cubic-bezier(0.22, 1, 0.36, 1)) and cut directly under reduced motion.",
+      "**Do** use the Reveal component wherever a real before/after pair exists."
+    ],
+    "donts": [
+      "**Don't** add drop shadows, elevation, gradients (outside image scrims) or rounded corners.",
+      "**Don't** use Metaforma Red as a section fill, icon colour or decoration, or as small text on bone.",
+      "**Don't** bold or uppercase the serif.",
+      "**Don't** put an uppercase label above a heading as an eyebrow or kicker.",
+      "**Don't** introduce stat counters, dark video heroes or orange-button clichés of the visualisation category.",
+      "**Don't** put headlines over photographs; set them on bone below or beside the image."
+    ]
+  }
+}

@@ -1,611 +1,501 @@
-export type Language = 'en' | 'de';
+export type Language = 'en' | 'de' | 'es';
 
-export interface LanguageDictionary {
-  navbar: {
-    home: string;
-    services: string;
-    philosophy: string;
-    portfolio: string;
-    blog: string;
-    contact: string;
-  };
-  hero: {
-    title_part1: string;
-    title_part2: string;
-    subtitle: string;
-    cta: string;
-  };
-  services: {
-    sector1_label: string;
-    sector1_title1: string;
-    sector1_title2: string;
-    sector1_desc: string;
-    sector2_label: string;
-    sector2_title1: string;
-    sector2_title2: string;
-    sector2_desc: string;
-    pillar3_label: string;
-    pillar3_title1: string;
-    pillar3_title2: string;
-    pillar3_desc: string;
-    growth_label: string;
-    growth_title1: string;
-    growth_title2: string;
-    growth_desc: string;
-    growth_pillar1_title: string;
-    growth_pillar1_desc: string;
-    growth_pillar2_title: string;
-    growth_pillar2_desc: string;
-    growth_pillar3_title: string;
-    growth_pillar3_desc: string;
-    showcase_label: string;
-    showcase_title1: string;
-    showcase_title2: string;
-    neubau_showcase_label: string;
-    neubau_showcase_title1: string;
-    neubau_showcase_title2: string;
-    philosophy_label: string;
-    philosophy_title1: string;
-    philosophy_title2: string;
-    philosophy_p1: string;
-    philosophy_p2: string;
-    philosophy_p2_highlight: string;
-    cta_portfolio: string;
-    cta_inquiry: string;
-    cta_open_library: string;
-    cta_start_inquiry_sm: string;
-    cta_start_inquiry_lg: string;
-    cta_inquire_strategy: string;
-    cta_start_strategy: string;
-    label_performance: string;
-    label_visibility: string;
-    label_engagement: string;
-    label_conversion_boost: string;
-    title_web_conversion: string;
-    title_seo_authority: string;
-    title_video_strategy: string;
-    highlight_philosophy: string;
-    highlight_growth: string;
-    project_coworking: string;
-    project_lofts: string;
-    project_multifamily: string;
-    project_apartment: string;
-    project_penthouse: string;
-    project_coworking_sub: string;
-    project_lofts_sub: string;
-    project_multifamily_sub: string;
-    project_apartment_sub: string;
-    project_penthouse_sub: string;
-    project_coworking_desc: string;
-    project_lofts_desc: string;
-    project_multifamily_desc: string;
-    project_apartment_desc: string;
-    project_penthouse_desc: string;
-  };
-  footer: {
-    mission: string;
-    pillars: string;
-    imprint: string;
-    imp_brand: string;
-    imp_contact: string;
-    imp_email: string;
-    imp_tax: string;
-  };
-  chat: {
-    title: string;
-    subtitle: string;
-    welcome: string;
-    placeholder: string;
-    btn_send: string;
-    typing: string;
-  };
-  process: {
-    title: string;
-    step1_title: string;
-    step1_desc: string;
-    step2_title: string;
-    step2_desc: string;
-    step3_title: string;
-    step3_desc: string;
-  };
-  service_highlights: {
-    s1_title: string;
-    s1_desc: string;
-    s2_title: string;
-    s2_desc: string;
-    s3_title: string;
-    s3_desc: string;
-    s4_title: string;
-    s4_desc: string;
-  };
-  trusted_partners: {
-    title: string;
-  };
-  expertise: {
-    label: string;
-    title: string;
-    faq1_q: string;
-    faq1_a: string;
-    faq2_q: string;
-    faq2_a: string;
-    faq3_q: string;
-    faq3_a: string;
-  };
-  tags: {
-    workplace: string;
-    heritage_reuse: string;
-    modernist: string;
-    industrial_heritage: string;
-    luxus_lofts: string;
-    adaptive_reuse: string;
-    heritage: string;
-    multi_family: string;
-    residential: string;
-    commercial: string;
-    modern_new_build: string;
-    glass_architecture: string;
-    office: string;
-    digital_synthesis: string;
-    industrial: string;
-  };
-  common: {
-    portfolio: string;
-    inquiry: string;
-  };
-  contact_form: {
-    submitted_title: string;
-    submitted_subtitle: string;
-    label_get_in_touch: string;
-    title_start: string;
-    title_highlight: string;
-    description: string;
-    hq_label: string;
-    hq_desc: string;
-    field_name: string;
-    field_email: string;
-    field_vision: string;
-    placeholder_name: string;
-    placeholder_email: string;
-    placeholder_vision: string;
-    btn_submit: string;
-  };
-  ui: {
-    export_pdf: string;
-    insights: string;
-    type: string;
-    location: string;
-    synthesis_comparison: string;
-    before: string;
-    after: string;
-    immersive_perspective: string;
-    cinematic_synthesis: string;
-    immersive_vision: string;
-    gallery: string;
-    return_to_portfolio: string;
-    close_detail: string;
-    tap_to_close: string;
-    heritage_reuse: string;
-    gallery_desc: string;
-    view_gallery: string;
-  };
-  portfolio_ui: {
-    title_part1: string;
-    title_part2: string;
-    view_mode_cards_desc: string;
-    view_mode_cloud_desc: string;
-    view_standard: string;
-    view_grid_cloud: string;
-  };
-  seo: {
-    title: string;
-    description: string;
-    keywords: string;
-  }
-}
-
-export const translations: Record<Language, LanguageDictionary> = {
-  en: {
-    navbar: {
-      home: 'Home',
-      services: 'Services',
-      philosophy: 'Philosophy',
-      portfolio: 'Portfolio',
-      blog: 'Blog',
-      contact: 'Contact Now'
-    },
-    hero: {
-      title_part1: 'transforming properties',
-      title_part2: 'with ai-driven renders',
-      subtitle: 'Elevate listings. Define spaces.',
-      cta: 'Start Inquiry'
-    },
-    services: {
-      sector1_label: 'SECTOR I',
-      sector1_title1: 'Heritage',
-      sector1_title2: 'Adaptive Reuse',
-      sector1_desc: 'We specialize in Denkmalschutz (Historic Preservation). Our AI-driven process respects the architectural soul of the past while projecting the luxury potential for tomorrow\'s investors.',
-      sector2_label: 'SECTOR II',
-      sector2_title1: 'Modern New Builds',
-      sector2_title2: 'Defining the Skyline',
-      sector2_desc: 'From high-end residential complexes to cutting-edge commercial spaces. We provide technical precision and aesthetic perfection to ensure market dominance from the first concept.',
-      pillar3_label: 'GROWTH',
-      pillar3_title1: 'Digital Strategy',
-      pillar3_title2: 'for AEC Leaders',
-      pillar3_desc: 'Empowering high-end architectural and heritage projects with data-driven online positioning, increased user trust, and maximized market conversion.',
-      growth_label: 'Growth Ecosystem',
-      growth_title1: 'scale your vision',
-      growth_title2: 'with digital assets',
-      growth_desc: 'We provide the technical framework to showcase your projects on any platform with ',
-      growth_pillar1_title: 'Conversion web ecosystems',
-      growth_pillar1_desc: 'Digital stages that increase investor trust and maximize photorealistic conversion.',
-      growth_pillar2_title: 'Cinematic storytelling',
-      growth_pillar2_desc: 'High-impact video campaigns that increase purchase intent by 97% across AEC sectors.',
-      growth_pillar3_title: 'Strategic market authority',
-      growth_pillar3_desc: 'SEO and organic positioning to dominate the AEC sector using heritage search intent.',
-      showcase_label: 'STRATEGY',
-      showcase_title1: 'Visionary',
-      showcase_title2: 'Transformations',
-      neubau_showcase_label: 'PORTFOLIO',
-      neubau_showcase_title1: 'New Build',
-      neubau_showcase_title2: 'Synthesis',
-      philosophy_label: 'the philosophy',
-      philosophy_title1: 'the living',
-      philosophy_title2: 'element',
-      philosophy_p1: 'Our philosophy is rooted in the emotional resonance of a space. We master the dialogue between light, texture, and cinematic depth to capture the ‘Living Element.’',
-      philosophy_p2: 'From restoring historic landmarks to developing contemporary visions from the ground up, we invite investors to inhabit the future today. We bridge the gap between technical blueprints and the aspiration of an elevated lifestyle. Whether Heritage or New Build, we ensure ',
-      philosophy_p2_highlight: 'every project is lived before it is built.',
-      cta_portfolio: 'VIEW PORTFOLIO',
-      cta_inquiry: 'INQUIRY NOW',
-      cta_open_library: 'OPEN LIBRARY',
-      cta_start_inquiry_sm: 'START YOUR INQUIRY',
-      cta_start_inquiry_lg: 'INQUIRE NOW',
-      cta_inquire_strategy: 'INQUIRE STRATEGY',
-      cta_start_strategy: 'START STRATEGY',
-      label_performance: 'Performance',
-      label_visibility: 'Visibility',
-      label_engagement: 'Engagement',
-      label_conversion_boost: 'Conversion Boost',
-      title_web_conversion: 'Web Conversion',
-      title_seo_authority: 'SEO Authority',
-      title_video_strategy: 'Immersive Video Strategy',
-      highlight_philosophy: 'light, texture, and cinematic depth',
-      highlight_growth: 'maximum engagement',
-      project_coworking: 'Coworking space Wuppertal',
-      project_lofts: 'Luxury lofts Nuremberg',
-      project_multifamily: 'Heritage Multi-Family Wuppertal',
-      project_apartment: 'Apartment complex',
-      project_penthouse: 'NRW Penthouse',
-      project_coworking_sub: 'Modern Workplace Integration',
-      project_lofts_sub: 'Industrial Heritage Conversion',
-      project_multifamily_sub: 'Historic Sector Transformation',
-      project_apartment_sub: 'Baden-Württemberg',
-      project_penthouse_sub: 'Luxury Lifestyle',
-      project_coworking_desc: 'A modern workplace integration within a historical architectural shell, blending industrial aesthetics with digital-age collaboration. This project reimagines high-ceilinged historical structures as high-performance, light-filled creative hubs.',
-      project_lofts_desc: 'Transformation of a historic industrial building into high-end residential lofts. This project preserves the raw industrial heritage and material soul while introducing luxury living amenities and cinematic spatial depth.',
-      project_multifamily_desc: 'A sophisticated adaptive reuse project transforming a former monastic complex into a premium multi-family residence. The design bridges historical sacred architecture with modern residential luxury.',
-      project_apartment_desc: 'A landmark high-end commercial development featuring a crystalline facade and visionary spatial architecture. This project defines modern luxury corporate environments.',
-      project_penthouse_desc: 'A visionary transformation of a high-end space into a cutting-edge luxury penthouse. This project showcases the power of digital synthesis in reimagining interior volumes.'
-    },
-    footer: {
-      mission: 'A studio dedicated to the preservation of physical heritage through advanced AI synthesis and digital architectural photorealism.',
-      pillars: 'SECTORS',
-      imprint: 'IMPRINT / LEGAL NOTICE',
-      imp_brand: 'Brand / Business Name:',
-      imp_contact: 'Contact / Business Address:',
-      imp_email: 'Email:',
-      imp_tax: 'Tax ID:'
-    },
-    chat: {
-      title: 'Heritage Advisor',
-      subtitle: 'Consulting on Space, History & Innovation',
-      welcome: 'How may I assist your heritage synthesis today?',
-      placeholder: 'Ask about monument adaptation...',
-      btn_send: 'Send',
-      typing: 'Synthesizing...'
-    },
-    process: {
-      title: 'Our Methodology',
-      step1_title: 'CONSULTATION',
-      step1_desc: 'Deep dive into heritage constraints and monument preservation requirements.',
-      step2_title: 'AI SYNTHESIS',
-      step2_desc: 'Generative photorealistic models visualize complex adaptive reuse of historical structures.',
-      step3_title: 'DIGITAL PORTFOLIO',
-      step3_desc: 'Providing blueprints and visionary renders for developers and conservationists.'
-    },
-    service_highlights: {
-      s1_title: 'AI Editorial Renders',
-      s1_desc: 'High-impact, AI-powered imagery for architectural publications and luxury catalogs.',
-      s2_title: 'Renovations & Heritage',
-      s2_desc: 'High-end visual transformation for refurbishments and historic landmarks via AI.',
-      s3_title: 'New Developments (New Build)',
-      s3_desc: 'Hyper-realistic AI visualizations for ground-up architectural projects.',
-      s4_title: 'Strategic Sales Assets',
-      s4_desc: 'AI-generated visual content designed to accelerate real estate investment.'
-    },
-    trusted_partners: {
-      title: 'Trusted Partners'
-    },
-    expertise: {
-      label: 'Insights & Expertise',
-      title: 'Mastering Digital Property Architecture',
-      faq1_q: 'How does 3D Architectural Visualization accelerate pre-sales for development projects?',
-      faq1_a: 'By generating cinematic 3D renders of unbuilt environments, we eliminate buyer friction. Real estate investors require an emotional connection to a space. Our digital synthesis creates photorealistic atmospheres with precise lighting and materiality, allowing developers to commercialize off-plan properties up to 40% faster.',
-      faq2_q: 'Why is AI-assisted rendering superior for Heritage Preservation (Denkmalschutz)?',
-      faq2_a: 'Historic adaptive reuse projects face strict preservation regulations. Traditional rendering is slow and rigid. Our pipeline respects existing historical structures while fluidly generating high-performance modern adaptations. We instantly visualize heritage conversions, showcasing the fusion of historic substance and modern living.',
-      faq3_q: 'What distinguishes Metaforma\'s Real Estate Marketing Renders?',
-      faq3_a: 'Our assets are optimized across the entire digital ecosystem from immersive website integrations to high-converting social media visual campaigns. We engineer every shadow and texture to maximize investor engagement and conversion.'
-    },
-    tags: {
-      workplace: 'Workplace',
-      heritage_reuse: 'Heritage Reuse',
-      modernist: 'Modernist',
-      industrial_heritage: 'Industrial Heritage',
-      luxus_lofts: 'Luxury Lofts',
-      adaptive_reuse: 'Adaptive Reuse',
-      heritage: 'Heritage',
-      multi_family: 'Multi-Family',
-      residential: 'Residential',
-      commercial: 'Commercial',
-      modern_new_build: 'Modern New Build',
-      glass_architecture: 'Glass Architecture',
-      office: 'Office',
-      digital_synthesis: 'Digital Synthesis',
-      industrial: 'Industrial'
-    },
-    common: {
-      portfolio: 'PORTFOLIO',
-      inquiry: 'INQUIRY'
-    },
-    contact_form: {
-      submitted_title: 'Inquiry Received.',
-      submitted_subtitle: 'Our synthesis team will reach out to you within 24 hours.',
-      label_get_in_touch: 'GET IN TOUCH',
-      title_start: 'Start Your',
-      title_highlight: 'Synthesis.',
-      description: 'Based in Berlin, Germany. Serving visionary real estate leaders globally with architecture and heritage transformation.',
-      hq_label: 'HQ BERLIN',
-      hq_desc: 'Berlin, Germany | Est. 2026',
-      field_name: 'Your Name',
-      field_email: 'Business Email',
-      field_vision: 'Project Vision',
-      placeholder_name: 'John Doe',
-      placeholder_email: 'john@example.com',
-      placeholder_vision: 'Tell us about your architectural asset...',
-      btn_submit: 'Request Inquiry'
-    },
-    ui: {
-
-      blog: 'BLOG',
-      type: 'Type',
-      location: 'Location',
-      synthesis_comparison: 'SYNTHESIS COMPARISON',
-      before: 'BEFORE',
-      after: 'AFTER',
-      immersive_perspective: 'IMMERSIVE PERSPECTIVE',
-      cinematic_synthesis: 'CINEMATIC SYNTHESIS',
-      immersive_vision: 'IMMERSIVE VISION',
-      gallery: 'GALLERY',
-      return_to_portfolio: 'Return to Portfolio',
-      close_detail: 'Close Detail',
-      tap_to_close: 'Tap to close',
-      heritage_reuse: 'Heritage Reuse',
-      gallery_desc: 'Perspectives showcasing the digital synthesis of heritage preservation and high-performance adaptation.',
-      view_gallery: 'View Gallery'
-    },
-    portfolio_ui: {
-      title_part1: 'Adaptive AI',
-      title_part2: 'Architecture',
-      view_mode_cards_desc: 'A specialized collection focusing on the intersection of heritage preservation and generative photorealism.',
-      view_mode_cloud_desc: 'A cinematic cloud of project perspectives. Tap any visual to immerse yourself in the detailed project synthesis.',
-      view_standard: 'Standard',
-      view_grid_cloud: 'Grid Cloud'
-    },
-    seo: {
-      title: 'AI Architectural Renders | High-End Real Estate Marketing | Metaforma',
-      description: 'Premium AI-driven architectural visualizations for luxury property marketing across Germany. Accelerate pre-sales with cinematic renders for heritage adaptive reuse and new construction.',
-      keywords: 'Real Estate Marketing Renders, property commercialization visuals, high-end architecture rendering Germany, heritage transformation, premium expose visuals'
-    }
+const en = {
+  meta: {
+    homeTitle: 'Metaforma — AI Architectural Renders for High-End Real Estate',
+    homeDescription:
+      'AI-driven architectural renders and films for heritage conversions, new developments and real-furniture staging. A studio in Berlin and Viña del Mar for high-end real estate in Germany, Austria, Switzerland and Chile.',
+    contactTitle: 'Start a project — Metaforma',
+    contactDescription: 'Send a photo of your building and tell us what it will become. Metaforma, Berlin and Viña del Mar.',
+    projectsTitle: 'Projects — Metaforma',
+    projectsDescription: 'Heritage buildings, conversions and new homes, photographed as they stand and rendered by Metaforma as they will be lived in.',
+    journalTitle: 'Journal — Metaforma',
+    journalDescription: 'Notes on AI-assisted architectural visualisation, heritage refurbishment and property marketing.',
+    notFoundTitle: 'Page not found — Metaforma',
   },
-  de: {
-    navbar: {
-      home: 'Startseite',
-      services: 'Leistungen',
-      philosophy: 'Philosophie',
-      portfolio: 'Portfolio',
-      blog: 'Blog',
-      contact: 'Jetzt Kontaktieren'
-    },
-    hero: {
-      title_part1: 'Immobilien Transformieren',
-      title_part2: 'mit KI-gestützten Renderings',
-      subtitle: 'Exzellente Präsentation. Räume Definieren.',
-      cta: 'Anfrage Starten'
-    },
-    services: {
-      sector1_label: 'SEKTOR I',
-      sector1_title1: 'Denkmalschutz',
-      sector1_title2: 'Adaptive Umnutzung',
-      sector1_desc: 'Wir spezialisieren uns auf den Denkmalschutz. Unser KI-gestützter Prozess respektiert die architektonische Seele der Vergangenheit und projiziert gleichzeitig das Luxuspotenzial für Investoren von morgen.',
-      sector2_label: 'SEKTOR II',
-      sector2_title1: 'Moderne Neubauten',
-      sector2_title2: 'Die Skyline Definieren',
-      sector2_desc: 'Von High-End-Wohnkomplexen bis hin zu modernsten Gewerbeflächen. Wir bieten technische Präzision und ästhetische Perfektion, um die Marktführerschaft vom ersten Entwurf an sicherzustellen.',
-      pillar3_label: 'WACHSTUM',
-      pillar3_title1: 'Digitale Strategie',
-      pillar3_title2: 'für AEC-Experten',
-      pillar3_desc: 'Stärkung von High-End-Architektur- und Kulturerbeprojekten durch datengestützte Online-Positionierung, erhöhtes Nutzervertrauen und maximale Marktkonvertierung.',
-      growth_label: 'Wachstums-Ökosystem',
-      growth_title1: 'Vision Skalieren',
-      growth_title2: 'mit digitalen Assets',
-      growth_desc: 'Wir bieten den technischen Rahmen, um Ihre Projekte auf jeder Plattform mit maximalem Engagement präsentieren zu können.',
-      growth_pillar1_title: 'Konvertierungs-Web-Ökosysteme',
-      growth_pillar1_desc: 'Digitale Bühnen, die das Vertrauen der Investoren stärken und die fotorealistische Konvertierung maximieren.',
-      growth_pillar2_title: 'Kinoreifes Storytelling',
-      growth_pillar2_desc: 'Wirkungsvolle Videokampagnen, die die Kaufabsicht in AEC-Sektoren um 97% steigern.',
-      growth_pillar3_title: 'Strategische Marktautorität',
-      growth_pillar3_desc: 'SEO und organische Positionierung, um den AEC-Sektor durch gezielte Suchabsichten zu dominieren.',
-      showcase_label: 'STRATEGIE',
-      showcase_title1: 'Visionäre',
-      showcase_title2: 'Transformationen',
-      neubau_showcase_label: 'PORTFOLIO',
-      neubau_showcase_title1: 'Neubau',
-      neubau_showcase_title2: 'Synthese',
-      philosophy_label: 'Die Philosophie',
-      philosophy_title1: 'Das Lebendige',
-      philosophy_title2: 'Element',
-      philosophy_p1: 'Unsere Philosophie wurzelt in der emotionalen Resonanz eines Raumes. Wir beherrschen den Dialog zwischen Licht, Textur und kinoreifer Tiefe, um das „lebendige Element“ einzufangen.',
-      philosophy_p2: 'Von der Restaurierung historischer Wahrzeichen bis hin zur Entwicklung zeitgenössischer Visionen laden wir Investoren ein, die Zukunft schon heute zu bewohnen. Wir schließen die Lücke zwischen technischen Entwürfen und dem Anspruch an einen gehobenen Lebensstil. Ob Erbe oder Neubau, wir stellen sicher, dass ',
-      philosophy_p2_highlight: 'jedes Projekt gelebt wird, bevor es gebaut wird.',
-      cta_portfolio: 'PORTFOLIO ANSEHEN',
-      cta_inquiry: 'JETZT ANFRAGEN',
-      cta_open_library: 'BIBLIOTHEK ÖFFNEN',
-      cta_start_inquiry_sm: 'ANFRAGE STARTEN',
-      cta_start_inquiry_lg: 'JETZT ANFRAGEN',
-      cta_inquire_strategy: 'STRATEGIE ANFRAGEN',
-      cta_start_strategy: 'STRATEGIE STARTEN',
-      label_performance: 'Performance',
-      label_visibility: 'Sichtbarkeit',
-      label_engagement: 'Interaktion',
-      label_conversion_boost: 'Konvertierungs-Schub',
-      title_web_conversion: 'Web-Konvertierung',
-      title_seo_authority: 'SEO-Autorität',
-      title_video_strategy: 'Immersive Videostrategie',
-      highlight_philosophy: 'Licht, Textur und kinoreife Tiefe',
-      highlight_growth: 'maximales Engagement',
-      project_coworking: 'Coworking Space Wuppertal',
-      project_lofts: 'Luxuslofts Nürnberg',
-      project_multifamily: 'Denkmal Mehrfamilienhaus Wuppertal',
-      project_apartment: 'Wohnkomplex',
-      project_penthouse: 'NRW Penthouse',
-      project_coworking_sub: 'Moderne Arbeitsplatz-Integration',
-      project_lofts_sub: 'Industriekultur-Umnutzung',
-      project_multifamily_sub: 'Historische Sektor-Transformation',
-      project_apartment_sub: 'Baden-Württemberg',
-      project_penthouse_sub: 'Luxuriöser Lebensstil',
-      project_coworking_desc: 'Moderne Arbeitsplatz-Integration in historischem Gewand, die industrielle Ästhetik mit digitaler Zusammenarbeit verbindet. Dieses Projekt verwandelt hohe historische Strukturen in lichtdurchflutete Kreativzentren.',
-      project_lofts_desc: 'Transformation eines historischen Industriegebäudes in hochwertige Wohnlofts. Dieses Projekt bewahrt das industrielle Erbe, während es luxuriöse Annehmlichkeiten und räumliche Tiefe einführt.',
-      project_multifamily_desc: 'Ein anspruchsvolles Umnutzungsprojekt, das einen ehemaligen Klosterkomplex in eine Premium-Wohnanlage verwandelt. Das Design verbindet historische Sakralarchitektur mit modernem Wohnluxus.',
-      project_apartment_desc: 'Ein wegweisendes gewerbliches Projekt mit kristalliner Fassade und visionärer Raumarchitektur. Dieses Projekt definiert moderne Luxus-Unternehmensumgebungen.',
-      project_penthouse_desc: 'Eine visionäre Transformation eines High-End-Raums in ein hochmodernes Luxus-Penthouse. Dieses Projekt zeigt die Kraft der digitalen Synthese bei der Neugestaltung von Innenräumen.'
-    },
-    footer: {
-      mission: 'Ein Studio, das sich der Erhaltung des physischen Erbes durch fortschrittliche KI-Synthese und digitalen Architektur-Fotorealismus widmet.',
-      pillars: 'SEKTOREN',
-      imprint: 'IMPRESSUM / RECHTLICHER HINWEIS',
-      imp_brand: 'Marke / Unternehmensname:',
-      imp_contact: 'Kontakt / Geschäftsadresse:',
-      imp_email: 'E-Mail:',
-      imp_tax: 'Steuernummer:'
-    },
-    chat: {
-      title: 'Denkmal-Berater',
-      subtitle: 'Beratung zu Raum, Geschichte & Innovation',
-      welcome: 'Wie kann ich Ihre Denkmal-Synthese heute unterstützen?',
-      placeholder: 'Fragen Sie nach Denkmal-Umnutzung...',
-      btn_send: 'Senden',
-      typing: 'Synthetisiere...'
-    },
-    process: {
-      title: 'Unsere Methodik',
-      step1_title: 'BERATUNG',
-      step1_desc: 'Tiefgehende Analyse von Denkmalschutz-Auflagen und Erhaltungsanforderungen.',
-      step2_title: 'KI-SYNTHESE',
-      step2_desc: 'Generative fotorealistische Modelle visualisieren die komplexe Umnutzung historischer Strukturen.',
-      step3_title: 'DIGITALES PORTFOLIO',
-      step3_desc: 'Bereitstellung von Entwürfen und visionären Renderings für Entwickler und Denkmalschützer.'
-    },
-    service_highlights: {
-      s1_title: 'KI Redaktions-Renderings',
-      s1_desc: 'KI-gestützte High-Impact-Bilder für Architekturpublikationen und Luxuskataloge.',
-      s2_title: 'Renovierung & Denkmalschutz',
-      s2_desc: 'Hochwertige visuelle Transformation für Denkmalschutz-Sanierungen via KI.',
-      s3_title: 'Neubau-Entwicklungen',
-      s3_desc: 'Hyperrealistische KI-Visualisierungen für Neubau-Architekturprojekte.',
-      s4_title: 'Strategische Vertriebs-Assets',
-      s4_desc: 'KI-generierte visuelle Inhalte zur Beschleunigung von Immobilien-Investitionen.'
-    },
-    trusted_partners: {
-      title: 'Vertrauenswürdige Partner'
-    },
-    expertise: {
-      label: 'Expertenwissen',
-      title: 'Digitale Immobilien-Architektur auf höchstem Niveau',
-      faq1_q: 'Wie beschleunigt 3D-Architekturvisualisierung den Vorverkauf von Immobilienprojekten?',
-      faq1_a: 'Durch die Erstellung von kinoreifen 3D-Renderings noch nicht gebauter Umgebungen beseitigen wir Kaufbarrieren. Immobilieninvestoren benötigen eine emotionale Bindung an einen Raum. Unsere digitale Synthese schafft fotorealistische Atmosphären mit präziser Beleuchtung und Materialität, die es Entwicklern ermöglichen, Immobilien off-plan bis zu 40 % schneller zu vermarkten.',
-      faq2_q: 'Warum ist KI-gestütztes Rendering überlegen für Denkmalschutz-Projekte?',
-      faq2_a: 'Historische Umnutzungsprojekte unterliegen strengen Auflagen. Traditionelles Rendering ist langsam und starr. Unsere Pipelines erlauben es uns, historische Strukturen zu respektieren und gleichzeitig hochmoderne Anpassungen fließend zu generieren. Wir visualisieren Denkmal-Umnutzungen sofort und zeigen die Verschmelzung von historischer Substanz und modernem Wohnen.',
-      faq3_q: 'Was unterscheidet die Immobilienmarketing-Renderings von Metaforma?',
-      faq3_a: 'Unsere Assets sind für das gesamte digitale Ökosystem optimiert von immersiven Website-Integrationen bis hin zu hochkonvertierenden visuellen Social-Media-Kampagnen. Wir berechnen jeden Schatten und jede Textur, um das Engagement der Investoren und die Konversionsrate zu maximieren.'
-    },
-    tags: {
-      workplace: 'Arbeitsplatz',
-      heritage_reuse: 'Denkmal-Umnutzung',
-      modernist: 'Modernistisch',
-      industrial_heritage: 'Industriekultur',
-      luxus_lofts: 'Luxus-Lofts',
-      adaptive_reuse: 'Adaptive Wiedernutzung',
-      heritage: 'Kulturerbe',
-      multi_family: 'Mehrfamilienhaus',
-      residential: 'Wohnbau',
-      commercial: 'Gewerbebau',
-      modern_new_build: 'Moderner Neubau',
-      glass_architecture: 'Glasarchitektur',
-      office: 'Büro',
-      digital_synthesis: 'Digitale Synthese',
-      industrial: 'Industriell'
-    },
-    common: {
-      portfolio: 'PORTFOLIO',
-      inquiry: 'ANFRAGE'
-    },
-    contact_form: {
-      submitted_title: 'Anfrage erhalten.',
-      submitted_subtitle: 'Unser Synthese-Team wird sich innerhalb von 24 Stunden bei Ihnen melden.',
-      label_get_in_touch: 'KONTAKT AUFNEHMEN',
-      title_start: 'Starten Sie Ihre',
-      title_highlight: 'Synthese.',
-      description: 'Ansässig in Berlin, Deutschland. Wir unterstützen visionäre Immobilienexperten weltweit mit Architektur- und Denkmal-Transformation.',
-      hq_label: 'HAUPTSITZ BERLIN',
-      hq_desc: 'Berlin, Deutschland | Gegr. 2026',
-      field_name: 'Ihr Name',
-      field_email: 'Geschäftliche E-Mail',
-      field_vision: 'Projekt-Vision',
-      placeholder_name: 'Max Mustermann',
-      placeholder_email: 'max@beispiel.de',
-      placeholder_vision: 'Erzählen Sie uns von Ihrem architektonischen Projekt...',
-      btn_submit: 'Anfrage Senden'
-    },
-    ui: {
+  nav: {
+    projects: 'Projects',
+    process: 'Process',
+    services: 'Services',
+    journal: 'Journal',
+    inquiry: 'Start a project',
+    menu: 'Menu',
+    close: 'Close',
+    skip: 'Skip to content',
+    top: 'Back to top',
+  },
+  hero: {
+    title: 'Transforming properties <em>with AI‑driven renders.</em>',
+    lead: 'Elevate listings. Define spaces.',
+    cta: 'Start a project',
+    project: 'Riverside factory · Wuppertal',
+    skip: 'Skip to services',
+    pause: 'Pause films',
+    play: 'Play films',
+    slide: 'Film',
+  },
+  reveal: {
+    before: 'Today · photo',
+    after: 'Visualisation',
+    label: 'Compare existing building and visualisation',
+  },
+  intro: {
+    label: 'The philosophy · The living element',
+    text: 'Every project is lived before it is built.',
+    body: 'Our philosophy is rooted in the emotional resonance of a space. We master the dialogue between light, texture and cinematic depth, so investors can inhabit the future today.',
+  },
+  clients: {
+    label: 'For owners and developers, including',
+  },
+  process: {
+    title: 'Visionary transformations.',
+    input: 'Input',
+    output: 'Result',
+  },
+  projects: {
+    title: 'Projects',
+    view: 'View project',
+    all: 'All projects',
+    lead: 'Heritage conversions and new developments, visualised across Germany.',
+  },
+  services: {
+    title: 'Services',
+    items: [
+      { name: 'Renovations & Heritage', text: 'High-end visual transformation for refurbishments and listed landmarks. We respect the architectural soul of the past and project its potential for tomorrow.' },
+      { name: 'New Developments', text: 'Hyper-realistic visualisations for ground-up projects, with technical precision and aesthetic perfection from the first concept.' },
+      { name: 'Real-Furniture Staging', text: 'Empty spaces staged with real, purchasable furniture and rendered for listings that sell.' },
+      { name: 'Strategic Sales Assets', text: 'Films, aerial views and campaign stills designed to accelerate real estate investment.' },
+    ],
+    formatsLabel: 'As',
+    formats: ['Stills', 'Films', 'Aerial views', 'Scenes with people'],
+    usesLabel: 'For',
+    uses: ['Exposés', 'Off-plan sales', 'Project websites', 'Listing portals', 'Financing'],
+  },
+  growth: {
+    label: 'Growth',
+    title: 'Scale your vision <em>with digital assets.</em>',
+    lead: 'We put your project on every platform where buyers and investors decide.',
+    pillars: [
+      { name: 'Project websites', text: 'Digital stages that build investor trust.' },
+      { name: 'Cinematic storytelling', text: 'Video campaigns for launch and sales.' },
+      { name: 'Market visibility', text: 'SEO and organic positioning for heritage and new-build search.' },
+    ],
+    cta: 'Ask about campaigns',
+  },
+  faq: {
+    title: 'Questions',
+    items: [
+      { q: 'How does architectural visualisation accelerate pre\u2011sales?', a: 'Investors need an emotional connection to a space. Our cinematic renders give unbuilt projects precise light and materiality, so off-plan properties can be marketed with confidence.' },
+      { q: 'Why is AI-assisted rendering ideal for heritage (Denkmalschutz)?', a: 'Listed buildings face strict preservation rules. Our pipeline respects the historic structure and generates the modern adaptation around it, showing the fusion of historic substance and contemporary living.' },
+      { q: 'What do you need to start?', a: 'A single photo, a Google Earth capture or a footprint. Share your vision, and we return a proposal.' },
+      { q: 'What distinguishes Metaforma renders?', a: 'We start from your real building, not a generic model, so its geometry and historic details stay intact. Every image is then framed and lit like a film still.' },
+    ],
+  },
+  journal: {
+    kicker: 'Journal',
+    title: 'Notes from the studio.',
+    all: 'All articles',
+    read: 'Read',
+    back: 'Journal',
+    related: 'More from the journal',
+    cta: 'Have a building in mind?',
+  },
+  inquiry: {
+    kicker: 'Start a project',
+    title: 'Tell us about your building.',
+    text: 'Send a photo of your property and share your vision. We return a proposal.',
+    direct: 'Or write directly',
+    name: 'Name',
+    email: 'Email',
+    company: 'Company (optional)',
+    type: 'Project',
+    types: ['Existing / listed', 'New build', 'Interior', 'Not sure yet'],
+    message: 'About the project',
+    messagePlaceholder: 'Location, current state, planned use, what the images are for…',
+    consent: 'I agree that my details are used to answer my inquiry. See the <a href="{privacy}">privacy policy</a>.',
+    submit: 'Send inquiry',
+    sending: 'Sending…',
+    error: 'Something went wrong. Please write to info@metaforma-ai.com instead.',
+    doneTitle: 'Thank you.',
+    doneText: 'Your inquiry has arrived. We will get back to you shortly.',
+  },
+  project: {
+    location: 'Location',
+    category: 'Type',
+    scope: 'Scope',
+    images: 'Images',
+    pairNote: 'Left: the building today. Right: the visualisation.',
+    films: 'Films',
+    next: 'Next project',
+    all: 'All projects',
+  },
+  footer: {
+    studio: 'AI-driven architectural renders for heritage and new developments. Studios in Berlin, Germany, and Viña del Mar, Chile.',
+    site: 'Site',
+    contact: 'Contact',
+    legal: 'Legal',
+    imprint: 'Imprint',
+    privacy: 'Privacy',
+    cookies: 'Cookie settings',
+  },
+  cookies: {
+    text: 'We use Google Analytics only if you agree, to understand how the site is used. You can change this at any time in the footer.',
+    accept: 'Accept analytics',
+    reject: 'Only necessary',
+    more: 'Privacy policy',
+  },
+  notFound: {
+    title: 'This page does not exist.',
+    text: 'The link may be old, or the page has moved.',
+    home: 'Back to the start',
+  },
+};
 
-      blog: 'BLOG',
-      type: 'Typ',
-      location: 'Standort',
-      synthesis_comparison: 'SYNTHESE-VERGLEICH',
-      before: 'VORHER',
-      after: 'NACHHER',
-      immersive_perspective: 'IMMERSIVE PERSPEKTIVE',
-      cinematic_synthesis: 'KINOREIFE SYNTHESE',
-      immersive_vision: 'IMMERSIVE VISION',
-      gallery: 'GALERIE',
-      return_to_portfolio: 'Zurück zum Portfolio',
-      close_detail: 'Detail schließen',
-      tap_to_close: 'Zum Schließen tippen',
-      heritage_reuse: 'Denkmal-Wiedernutzung',
-      gallery_desc: 'Perspektiven, die die digitale Synthese von Denkmalpflege und Hochleistungs-Adaption zeigen.',
-      view_gallery: 'Galerie Ansehen'
-    },
-    portfolio_ui: {
-      title_part1: 'Adaptive KI',
-      title_part2: 'Architektur',
-      view_mode_cards_desc: 'Eine spezialisierte Sammlung, die sich auf die Schnittstelle zwischen Denkmalpflege und generativer Fotorealistik konzentriert.',
-      view_mode_cloud_desc: 'Eine kinoreife Cloud von Projektperspektiven. Tippen Sie auf ein beliebiges Bild, um in die detaillierte Projektsynthese einzutauchen.',
-      view_standard: 'Standard',
-      view_grid_cloud: 'Raster-Cloud'
-    },
-    seo: {
-      title: 'Architekturvisualisierung KI | High-End Immobilienmarketing | Metaforma',
-      description: 'Premium KI-Architekturvisualisierung für die Vermarktung von Luxusimmobilien in Deutschland. Beschleunigen Sie Verkäufe mit kinoreifen Exposé-Renderings für Denkmalschutz und Neubau.',
-      keywords: 'Immobilienmarketing Renderings, Exposé-Visualisierung, Denkmalschutz Vermarktung, High-End Architekturvisualisierung Deutschland, Bauträger-Service KI'
-    }
+export type Dictionary = typeof en;
+
+const de: Dictionary = {
+  meta: {
+    homeTitle: 'Metaforma — KI-Architekturvisualisierung für High-End-Immobilien',
+    homeDescription:
+      'KI-gestützte Architekturvisualisierungen und Filme für Denkmalumnutzung, Neubauprojekte und Staging mit echten Möbeln. Ein Studio in Berlin und Viña del Mar für High-End-Immobilien in Deutschland, Österreich, der Schweiz und Chile.',
+    contactTitle: 'Projekt anfragen — Metaforma',
+    contactDescription: 'Schicken Sie uns ein Foto Ihres Gebäudes und erzählen Sie, was daraus werden soll. Metaforma, Berlin und Viña del Mar.',
+    projectsTitle: 'Projekte — Metaforma',
+    projectsDescription: 'Denkmal, Umnutzung und Neubau, fotografiert, wie sie heute stehen, und von Metaforma so gerendert, wie man darin leben wird.',
+    journalTitle: 'Journal — Metaforma',
+    journalDescription: 'Beiträge zu KI-gestützter Architekturvisualisierung, Denkmalsanierung und Immobilienvermarktung.',
+    notFoundTitle: 'Seite nicht gefunden — Metaforma',
+  },
+  nav: {
+    projects: 'Projekte',
+    process: 'Verfahren',
+    services: 'Leistungen',
+    journal: 'Journal',
+    inquiry: 'Projekt anfragen',
+    menu: 'Menü',
+    close: 'Schließen',
+    skip: 'Zum Inhalt springen',
+    top: 'Nach oben',
+  },
+  hero: {
+    title: 'Immobilien verwandeln <em>mit KI-Renderings.</em>',
+    lead: 'Exposés aufwerten. Räume definieren.',
+    cta: 'Projekt anfragen',
+    project: 'Fabrik am Fluss · Wuppertal',
+    skip: 'Zu den Leistungen',
+    pause: 'Filme anhalten',
+    play: 'Filme abspielen',
+    slide: 'Film',
+  },
+  reveal: {
+    before: 'Heute · Foto',
+    after: 'Visualisierung',
+    label: 'Bestand und Visualisierung vergleichen',
+  },
+  intro: {
+    label: 'Die Philosophie · Das lebendige Element',
+    text: 'Jedes Projekt wird gelebt, bevor es gebaut wird.',
+    body: 'Unsere Philosophie wurzelt in der emotionalen Wirkung eines Raumes. Wir beherrschen den Dialog zwischen Licht, Textur und filmischer Tiefe – so bewohnen Investoren die Zukunft schon heute.',
+  },
+  clients: {
+    label: 'Für Bestandshalter und Projektentwickler, u. a.',
+  },
+  process: {
+    title: 'Visionäre Transformationen.',
+    input: 'Bestand',
+    output: 'Ergebnis',
+  },
+  projects: {
+    title: 'Projekte',
+    view: 'Projekt ansehen',
+    all: 'Alle Projekte',
+    lead: 'Denkmalumnutzungen und Neubauprojekte, visualisiert in ganz Deutschland.',
+  },
+  services: {
+    title: 'Leistungen',
+    items: [
+      { name: 'Sanierung & Denkmal', text: 'Hochwertige Visualisierung für Sanierungen und Baudenkmäler. Wir respektieren die architektonische Seele des Bestands und zeigen sein Potenzial für morgen.' },
+      { name: 'Neubauprojekte', text: 'Hyperrealistische Visualisierungen für Neubauten – technische Präzision und ästhetische Perfektion ab dem ersten Konzept.' },
+      { name: 'Staging mit echten Möbeln', text: 'Leere Räume, eingerichtet mit echten, kaufbaren Möbeln und gerendert für Exposés, die verkaufen.' },
+      { name: 'Vertriebsmaterial', text: 'Filme, Luftbilder und Kampagnenmotive, die Investitionsentscheidungen beschleunigen.' },
+    ],
+    formatsLabel: 'Als',
+    formats: ['Standbilder', 'Filme', 'Luftbilder', 'Szenen mit Menschen'],
+    usesLabel: 'Für',
+    uses: ['Exposés', 'Vorvermarktung', 'Projektwebsites', 'Immobilienportale', 'Finanzierung'],
+  },
+  growth: {
+    label: 'Growth',
+    title: 'Ihre Vision skalieren <em>mit digitalen Assets.</em>',
+    lead: 'Wir bringen Ihr Projekt auf jede Plattform, auf der Käufer und Investoren entscheiden.',
+    pillars: [
+      { name: 'Projektwebsites', text: 'Digitale Bühnen, die Vertrauen bei Investoren schaffen.' },
+      { name: 'Filmisches Storytelling', text: 'Videokampagnen für Launch und Vertrieb.' },
+      { name: 'Sichtbarkeit', text: 'SEO und organische Positionierung für Denkmal- und Neubausuchen.' },
+    ],
+    cta: 'Kampagnen anfragen',
+  },
+  faq: {
+    title: 'Fragen',
+    items: [
+      { q: 'Wie beschleunigt Architekturvisualisierung den Vorverkauf?', a: 'Investoren brauchen eine emotionale Verbindung zu einem Raum. Unsere filmischen Renderings geben ungebauten Projekten präzises Licht und echte Materialität – so lassen sich Objekte schon vor Baubeginn überzeugend vermarkten.' },
+      { q: 'Warum eignet sich KI-gestütztes Rendering für den Denkmalschutz?', a: 'Baudenkmäler unterliegen strengen Auflagen. Unsere Pipeline respektiert die historische Substanz und entwickelt die neue Nutzung um sie herum – die Verbindung von Bestand und zeitgemäßem Wohnen.' },
+      { q: 'Was brauchen Sie für den Anfang?', a: 'Ein einzelnes Foto, eine Google-Earth-Aufnahme oder einen Grundriss. Teilen Sie uns Ihre Vision mit, und wir senden Ihnen ein Angebot.' },
+      { q: 'Was zeichnet Metaforma-Renderings aus?', a: 'Wir gehen von Ihrem realen Gebäude aus, nicht von einem generischen Modell – Geometrie und historische Details bleiben erhalten. Jedes Bild wird anschließend gerahmt und ausgeleuchtet wie ein Filmstill.' },
+    ],
+  },
+  journal: {
+    kicker: 'Journal',
+    title: 'Notizen aus dem Studio.',
+    all: 'Alle Beiträge',
+    read: 'Lesen',
+    back: 'Journal',
+    related: 'Mehr aus dem Journal',
+    cta: 'Sie haben ein Gebäude im Blick?',
+  },
+  inquiry: {
+    kicker: 'Projekt anfragen',
+    title: 'Erzählen Sie uns von Ihrem Gebäude.',
+    text: 'Schicken Sie ein Foto und ein paar Zeilen dazu, was daraus werden soll. Sie erhalten von uns ein Angebot.',
+    direct: 'Oder direkt schreiben',
+    name: 'Name',
+    email: 'E-Mail',
+    company: 'Unternehmen (optional)',
+    type: 'Projekt',
+    types: ['Bestand / Denkmal', 'Neubau', 'Innenraum', 'Noch offen'],
+    message: 'Zum Projekt',
+    messagePlaceholder: 'Lage, heutiger Zustand, geplante Nutzung, wofür die Bilder gedacht sind …',
+    consent: 'Ich bin einverstanden, dass meine Angaben zur Beantwortung meiner Anfrage verwendet werden. Siehe <a href="{privacy}">Datenschutzerklärung</a>.',
+    submit: 'Anfrage senden',
+    sending: 'Wird gesendet …',
+    error: 'Das hat leider nicht geklappt. Bitte schreiben Sie direkt an info@metaforma-ai.com.',
+    doneTitle: 'Vielen Dank.',
+    doneText: 'Ihre Anfrage ist bei uns angekommen. Wir melden uns in Kürze.',
+  },
+  project: {
+    location: 'Ort',
+    category: 'Typ',
+    scope: 'Leistung',
+    images: 'Bilder',
+    pairNote: 'Links: das Gebäude heute. Rechts: die Visualisierung.',
+    films: 'Filme',
+    next: 'Nächstes Projekt',
+    all: 'Alle Projekte',
+  },
+  footer: {
+    studio: 'KI-gestützte Architekturvisualisierung für Denkmal und Neubau. Studios in Berlin und Viña del Mar, Chile.',
+    site: 'Seite',
+    contact: 'Kontakt',
+    legal: 'Rechtliches',
+    imprint: 'Impressum',
+    privacy: 'Datenschutz',
+    cookies: 'Cookie-Einstellungen',
+  },
+  cookies: {
+    text: 'Wir nutzen Google Analytics nur mit Ihrer Zustimmung, um zu verstehen, wie die Seite genutzt wird. Sie können das jederzeit im Footer ändern.',
+    accept: 'Analyse erlauben',
+    reject: 'Nur notwendige',
+    more: 'Datenschutzerklärung',
+  },
+  notFound: {
+    title: 'Diese Seite gibt es nicht.',
+    text: 'Vielleicht ist der Link veraltet oder die Seite ist umgezogen.',
+    home: 'Zur Startseite',
+  },
+};
+
+const es: Dictionary = {
+  meta: {
+    homeTitle: 'Metaforma — Renders arquitectónicos con IA para el mercado inmobiliario de alto nivel',
+    homeDescription:
+      'Renders y videos arquitectónicos con IA para reconversiones patrimoniales, nuevos desarrollos y home staging con muebles reales. Un estudio en Berlín y Viña del Mar para el mercado inmobiliario de alto nivel en Alemania, Austria, Suiza y Chile.',
+    contactTitle: 'Iniciar proyecto — Metaforma',
+    contactDescription: 'Envíenos una foto de su propiedad y cuéntenos en qué se convertirá. Metaforma, Berlín y Viña del Mar.',
+    projectsTitle: 'Proyectos — Metaforma',
+    projectsDescription: 'Edificios patrimoniales, reconversiones y viviendas nuevas, fotografiados tal como están y renderizados por Metaforma tal como se habitarán.',
+    journalTitle: 'Journal — Metaforma',
+    journalDescription: 'Notas sobre visualización arquitectónica con IA, rehabilitación patrimonial y marketing inmobiliario.',
+    notFoundTitle: 'Página no encontrada — Metaforma',
+  },
+  nav: {
+    projects: 'Proyectos',
+    process: 'Proceso',
+    services: 'Servicios',
+    journal: 'Journal',
+    inquiry: 'Iniciar proyecto',
+    menu: 'Menú',
+    close: 'Cerrar',
+    skip: 'Saltar al contenido',
+    top: 'Volver arriba',
+  },
+  hero: {
+    title: 'Transformar propiedades <em>con renders de IA.</em>',
+    lead: 'Elevar publicaciones. Definir espacios.',
+    cta: 'Iniciar proyecto',
+    project: 'Fábrica junto al río · Wuppertal',
+    skip: 'Ir a servicios',
+    pause: 'Pausar videos',
+    play: 'Reproducir videos',
+    slide: 'Video',
+  },
+  reveal: {
+    before: 'Hoy · foto',
+    after: 'Visualización',
+    label: 'Comparar edificio existente y visualización',
+  },
+  intro: {
+    label: 'La filosofía · El elemento vivo',
+    text: 'Cada proyecto se vive antes de construirse.',
+    body: 'Nuestra filosofía nace de la resonancia emocional de un espacio. Dominamos el diálogo entre luz, textura y profundidad cinematográfica, para que los inversionistas habiten hoy el futuro.',
+  },
+  clients: {
+    label: 'Para propietarios y desarrolladores, entre ellos',
+  },
+  process: {
+    title: 'Transformaciones visionarias.',
+    input: 'Existente',
+    output: 'Resultado',
+  },
+  projects: {
+    title: 'Proyectos',
+    view: 'Ver proyecto',
+    all: 'Todos los proyectos',
+    lead: 'Reconversiones patrimoniales y nuevos desarrollos, visualizados en toda Alemania.',
+  },
+  services: {
+    title: 'Servicios',
+    items: [
+      { name: 'Renovación y patrimonio', text: 'Transformación visual de alto nivel para renovaciones y monumentos protegidos. Respetamos el alma arquitectónica del pasado y proyectamos su potencial para el futuro.' },
+      { name: 'Nuevos desarrollos', text: 'Visualizaciones hiperrealistas para proyectos desde cero, con precisión técnica y perfección estética desde el primer concepto.' },
+      { name: 'Home staging con muebles reales', text: 'Espacios vacíos amoblados con muebles reales, que se pueden comprar, y renderizados para publicaciones que venden.' },
+      { name: 'Activos de venta estratégicos', text: 'Videos, vistas aéreas e imágenes de campaña pensados para acelerar la inversión inmobiliaria.' },
+    ],
+    formatsLabel: 'Como',
+    formats: ['Imágenes fijas', 'Videos', 'Vistas aéreas', 'Escenas con personas'],
+    usesLabel: 'Para',
+    uses: ['Brochures', 'Venta en verde', 'Sitios web de proyecto', 'Portales inmobiliarios', 'Financiamiento'],
+  },
+  growth: {
+    label: 'Growth',
+    title: 'Escale su visión <em>con activos digitales.</em>',
+    lead: 'Llevamos su proyecto a cada plataforma donde compradores e inversionistas deciden.',
+    pillars: [
+      { name: 'Sitios web de proyecto', text: 'Escenarios digitales que generan confianza en los inversionistas.' },
+      { name: 'Storytelling cinematográfico', text: 'Campañas de video para el lanzamiento y la venta.' },
+      { name: 'Visibilidad de mercado', text: 'SEO y posicionamiento orgánico para búsquedas de patrimonio y obra nueva.' },
+    ],
+    cta: 'Consultar por campañas',
+  },
+  faq: {
+    title: 'Preguntas',
+    items: [
+      { q: '¿Cómo acelera la visualización arquitectónica la preventa?', a: 'Los inversionistas necesitan una conexión emocional con un espacio. Nuestros renders cinematográficos dan a los proyectos aún no construidos una luz y una materialidad precisas, para vender en verde con total confianza.' },
+      { q: '¿Por qué el render con IA es ideal para el patrimonio?', a: 'Los edificios protegidos están sujetos a normas de conservación estrictas. Nuestro proceso respeta la estructura histórica y genera la nueva adaptación a su alrededor: la fusión entre la sustancia histórica y la vida contemporánea.' },
+      { q: '¿Qué necesitan para empezar?', a: 'Una sola foto, una captura de Google Earth o una planta. Compártanos su visión y le enviamos una propuesta.' },
+      { q: '¿Qué distingue a los renders de Metaforma?', a: 'Partimos de su edificio real, no de un modelo genérico, así que su geometría y sus detalles históricos se mantienen intactos. Luego cada imagen se encuadra e ilumina como un fotograma de cine.' },
+    ],
+  },
+  journal: {
+    kicker: 'Journal',
+    title: 'Notas desde el estudio.',
+    all: 'Todos los artículos',
+    read: 'Leer',
+    back: 'Journal',
+    related: 'Más del journal',
+    cta: '¿Tiene un edificio en mente?',
+  },
+  inquiry: {
+    kicker: 'Iniciar proyecto',
+    title: 'Cuéntenos sobre su edificio.',
+    text: 'Envíe una foto de su propiedad y comparta su visión. Le enviamos una propuesta.',
+    direct: 'O escríbanos directamente',
+    name: 'Nombre',
+    email: 'Correo electrónico',
+    company: 'Empresa (opcional)',
+    type: 'Proyecto',
+    types: ['Existente / patrimonial', 'Obra nueva', 'Interior', 'Aún no lo sé'],
+    message: 'Sobre el proyecto',
+    messagePlaceholder: 'Ubicación, estado actual, uso previsto, para qué son las imágenes…',
+    consent: 'Acepto que mis datos se usen para responder a mi consulta. Ver la <a href="{privacy}">política de privacidad</a>.',
+    submit: 'Enviar consulta',
+    sending: 'Enviando…',
+    error: 'Algo salió mal. Por favor, escríbanos a info@metaforma-ai.com.',
+    doneTitle: 'Gracias.',
+    doneText: 'Recibimos su consulta. Le responderemos a la brevedad.',
+  },
+  project: {
+    location: 'Ubicación',
+    category: 'Tipo',
+    scope: 'Alcance',
+    images: 'Imágenes',
+    pairNote: 'Izquierda: el edificio hoy. Derecha: la visualización.',
+    films: 'Videos',
+    next: 'Siguiente proyecto',
+    all: 'Todos los proyectos',
+  },
+  footer: {
+    studio: 'Renders arquitectónicos con IA para patrimonio y nuevos desarrollos. Estudios en Berlín, Alemania, y Viña del Mar, Chile.',
+    site: 'Sitio',
+    contact: 'Contacto',
+    legal: 'Legal',
+    imprint: 'Aviso legal',
+    privacy: 'Privacidad',
+    cookies: 'Configuración de cookies',
+  },
+  cookies: {
+    text: 'Usamos Google Analytics solo si usted lo acepta, para entender cómo se usa el sitio. Puede cambiarlo cuando quiera desde el pie de página.',
+    accept: 'Aceptar analítica',
+    reject: 'Solo necesarias',
+    more: 'Política de privacidad',
+  },
+  notFound: {
+    title: 'Esta página no existe.',
+    text: 'Puede que el enlace sea antiguo o que la página se haya movido.',
+    home: 'Volver al inicio',
+  },
+};
+
+export const translations: Record<Language, Dictionary> = { en, de, es };
+
+/* Route map: every page exists in all three languages. */
+export const paths = {
+  home: { en: '/', de: '/de', es: '/es' },
+  projects: { en: '/projects', de: '/de/projekte', es: '/es/proyectos' },
+  contact: { en: '/contact', de: '/de/contact', es: '/es/contacto' },
+  journal: { en: '/blog', de: '/de/blog', es: '/es/blog' },
+  imprint: { en: '/impressum', de: '/de/impressum', es: '/es/aviso-legal' },
+  privacy: { en: '/privacy', de: '/de/datenschutz', es: '/es/privacidad' },
+} as const;
+
+export const LANGUAGES: Language[] = ['en', 'de', 'es'];
+
+/** The language a path belongs to, from its prefix. */
+export const languageOf = (pathname: string): Language => {
+  const clean = pathname.replace(/\/+$/, '') || '/';
+  if (clean === '/de' || clean.startsWith('/de/')) return 'de';
+  if (clean === '/es' || clean.startsWith('/es/')) return 'es';
+  return 'en';
+};
+
+const PROJECTS_SEGMENT: Record<Language, string> = { en: '/projects', de: '/de/projekte', es: '/es/proyectos' };
+const BLOG_SEGMENT: Record<Language, string> = { en: '/blog', de: '/de/blog', es: '/es/blog' };
+
+export const projectPath = (lang: Language, slug: string) => `${PROJECTS_SEGMENT[lang]}/${slug}`;
+
+export const articlePath = (lang: Language, slug: string) => `${BLOG_SEGMENT[lang]}/${slug}`;
+
+/** Equivalent path in another language, for the language switch and hreflang. */
+export const alternatePath = (pathname: string, to: Language): string => {
+  const clean = pathname.replace(/\/+$/, '') || '/';
+  const from = languageOf(clean);
+  if (from === to) return clean;
+
+  for (const p of Object.values(paths)) {
+    if (p[from] === clean) return p[to];
   }
+  const project = clean.match(/^(?:\/de|\/es)?\/(?:projects|projekte|proyectos)\/([^/]+)$/);
+  if (project) return projectPath(to, project[1]);
+  const article = clean.match(/^(?:\/de|\/es)?\/blog\/([^/]+)$/);
+  if (article) return articlePath(to, article[1]);
+  return paths.home[to];
 };

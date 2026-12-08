@@ -4,6 +4,8 @@ import { StaticRouter } from 'react-router';
 import { HelmetProvider } from 'react-helmet-async';
 import App from './App';
 import { articles } from './content/articles';
+import { projects } from './content/projects';
+import { Language, paths, projectPath, articlePath } from './translations';
 
 export function render(url: string, context: any) {
   return ReactDOMServer.renderToString(
@@ -17,11 +19,15 @@ export function render(url: string, context: any) {
   );
 }
 
+/** Every indexable route, grouped by page so the sitemap can pair the two languages. */
+export function getRoutePairs(): Record<Language, string>[] {
+  return [
+    ...Object.values(paths).map((p) => ({ en: p.en, de: p.de, es: p.es })),
+    ...projects.map((p) => ({ en: projectPath('en', p.slug), de: projectPath('de', p.slug), es: projectPath('es', p.slug) })),
+    ...articles.map((a) => ({ en: articlePath('en', a.slug), de: articlePath('de', a.slug), es: articlePath('es', a.slug) })),
+  ];
+}
+
 export function getRoutes() {
-  const routes = ['/blog', '/de/blog'];
-  for (const article of articles) {
-    routes.push(`/blog/${article.slug}`);
-    routes.push(`/de/blog/${article.slug}`);
-  }
-  return routes;
+  return [...getRoutePairs().flatMap((p) => [p.en, p.de, p.es]), '/404'];
 }

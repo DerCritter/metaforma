@@ -65,6 +65,23 @@ export const articles: Article[] = [
         { type: 'p', content: 'Mit zunehmender Reife der Branche beobachten wir einen Wandel hin zu kollaborativen Entwurfsarbeitsplätzen wie Gendo, die über die einfache Generierung per Mausklick hinausgehen. Diese Plattformen bieten eine dedizierte Arbeitsfläche, auf der Teams mehrere Entwurfsiterationen an einem Ort speichern, bearbeiten, kommentieren und vergleichen können.' },
         { type: 'p', content: 'Letztendlich sind generative Modelle dafür gebaut, die Ideenfindung zu beschleunigen. Indem Sie das richtige Tool für den richtigen Input wählen – Veras für 3D-Modelle, ArchiVinci für Skizzen –, stellen Sie sicher, dass die KI Ihren Entwurfsprozess unterstützt, ohne die architektonische Integrität zu gefährden.' }
       ]
+    },
+    es: {
+      title: 'IA en arquitectura: del croquis al render en 2026',
+      description: 'Un mapa de las herramientas actuales de render con IA: cuándo conviene una integración BIM como Veras y cuándo una herramienta de ideación rápida como ArchiVinci.',
+      blocks: [
+        { type: 'p', content: 'En 2026, la IA aplicada al paso del croquis al render dejó de ser una novedad experimental para convertirse en una práctica habitual de la industria. La pregunta ya no es si usar IA, sino qué herramienta corresponde a cada etapa del proceso de diseño. Hoy el panorama se divide según cómo se integran estas herramientas con el software existente y qué tan bien respetan la intención geométrica del proyecto.' },
+        { type: 'image', src: '/assets/blog/project-outdoor.jpg', alt: 'Proyecto de flujo de trabajo arquitectónico' },
+        { type: 'h2', content: 'Plugins basados en el modelo (Veras)' },
+        { type: 'p', content: 'Cuando la precisión geométrica no es negociable, los generadores web independientes suelen fallar: inventan cambios estructurales que no existen. Ahí es donde destacan los plugins basados en el modelo. Herramientas como <a href="https://www.evolvelab.io/veras" target="_blank">Veras</a> trabajan directamente dentro de entornos BIM y CAD, como Revit, SketchUp y Rhino. Leen la geometría 3D activa y aplican materiales e iluminación generados con IA sin alterar el modelo de base.' },
+        { type: 'p', content: 'Este enfoque asegura que el archivo BIM siga siendo la única fuente de verdad para dimensiones y geometría construible, mientras la IA agiliza la comunicación con el cliente y la exploración de materiales.' },
+        { type: 'h2', content: 'Intérpretes de croquis (ArchiVinci y MyArchitectAI)' },
+        { type: 'p', content: 'En las primeras etapas del diseño, cuando solo existe un croquis a mano alzada o una captura plana de CAD, herramientas como <a href="https://archivinci.com" target="_blank">ArchiVinci</a> y <a href="https://myarchitectai.com" target="_blank">MyArchitectAI</a> permiten idear con rapidez. A partir de un dibujo lineal simple, deducen un render completo en segundos. Son extraordinariamente rápidas, pero carecen de las restricciones geométricas de un plugin BIM, por lo que sus resultados sirven más para moodboards internos que para una presentación final al cliente.' },
+        { type: 'callout', content: 'Si necesita moodboards artísticos de alto nivel sin restricciones geométricas estrictas, Midjourney sigue siendo referente para la exploración puramente estética a partir de prompts de texto.' },
+        { type: 'h2', content: 'La necesidad de un flujo de trabajo unificado' },
+        { type: 'p', content: 'A medida que la industria madura, se observa un giro hacia espacios de diseño colaborativo como Gendo, que van más allá de la generación con un solo clic. Estas plataformas ofrecen un lienzo propio donde los equipos pueden guardar, editar, anotar y comparar múltiples iteraciones de diseño en un solo lugar.' },
+        { type: 'p', content: 'En definitiva, los modelos generativos existen para acelerar la ideación. Al elegir la herramienta adecuada para cada insumo (Veras para modelos 3D, ArchiVinci para croquis), la IA respalda el proceso de diseño sin comprometer la integridad arquitectónica.' }
+      ]
     }
   }
 }
@@ -115,7 +132,7 @@ export const articles: Article[] = [
         ]
       },
       de: {
-        title: 'Wie man Immobilien-Assets aus einem minderwertigen Foto aufwertet',
+        title: 'Vom schwachen Bestandsfoto zum vermarktbaren Bild',
         description: 'Ein professioneller Leitfaden, wie wir methodisch schlechte Ausgangsfotos in umfassende, hochwertige Editorial-Rendering-Sets verwandeln.',
         blocks: [
           { type: 'p', content: 'Im Immobilienmarketing bestimmt die Qualität der visuellen Assets den wahrgenommenen Wert der Immobilie, noch bevor ein potenzieller Käufer den Raum betritt. Oft erhalten wir minderwertige Smartphone-Aufnahmen oder einfache 3D-Entwürfe. Unser Ziel ist es nicht nur, diese "besser aussehen zu lassen", sondern eine kohärente, fotorealistische Erzählung zu schaffen. Hier ist eine genaue Aufschlüsselung unserer Methodik.' },
@@ -150,6 +167,44 @@ export const articles: Article[] = [
           { type: 'p', content: 'Entscheidend ist, dass Sie demografische Voreingenommenheit (Bias) proaktiv managen müssen. Generative Modelle tendieren dazu, auf homogenisierte Populationen zurückzugreifen. Sie müssen in Ihrem Prompt aktiv angeben, dass Sie ethnisch ausgewogene Demografien wünschen, die verschiedene Ethnien integrieren, um moderne und vielfältige urbane Realitäten genau widerzuspiegeln.' },
           { type: 'h3', content: 'Umsetzung der Vision' },
           { type: 'p', content: 'Während die grundlegenden Konzepte einfach sind, erfordert das Erreichen konsistenter, kinoreifer und hochwertiger Editorial-Ergebnisse viel Zeit, architektonisches Urteilsvermögen und die Feinabstimmung von Parametern. Wenn Sie sich lieber auf den Verkauf der Immobilie konzentrieren möchten, während Profis die visuelle Synthese übernehmen, steht unser Team bereit.' }
+        ]
+      },
+      es: {
+        title: 'Cómo elevar una propiedad a partir de una foto de baja calidad',
+        description: 'Una guía profesional sobre cómo transformamos, con método, fotografías de base deficientes en sets completos de renders editoriales de alto nivel.',
+        blocks: [
+          { type: 'p', content: 'En el marketing inmobiliario, la calidad de las imágenes define el valor percibido de una propiedad antes de que el comprador cruce la puerta. Muchas veces recibimos fotos de celular de baja calidad o borradores 3D básicos. Nuestro objetivo no es solo "hacer que se vea mejor", sino construir una narrativa fotorrealista y coherente. Este es el detalle de nuestra metodología.' },
+          { type: 'comparison', before: '/assets/blog/raw-before-2.jpg', after: '/assets/blog/anchor-after.jpg', label: 'La transformación de base' },
+          { type: 'h2', content: 'Fase I: Definir la imagen ancla' },
+          { type: 'p', content: 'Antes de generar una galería completa, se necesita una "imagen ancla". Este primer render fija el entorno, la atmósfera y los parámetros de iluminación de toda la serie. Cuando se parte de una foto de baja calidad, la precisión del prompt lo es todo.' },
+          { type: 'p', content: 'Las condiciones atmosféricas deben dictarse de forma activa, a partir de un vocabulario específico. No deje que la IA adivine. Defina la hora del día y el clima lumínico eligiendo parámetros como Golden Hour, Early Morning, Overcast, Blue Hour o Night.' },
+          { type: 'image', src: '/assets/blog/light-settings.jpg', alt: 'Variaciones de iluminación atmosférica', size: 'reference' },
+          { type: 'p', content: 'También fijamos el estilo arquitectónico (por ejemplo, High-end, Industrial o Residential) y el equipo fotográfico que se quiere emular. Este es un ejemplo de un prompt base que podríamos usar:' },
+          { type: 'callout', content: '"Create a photorealistic version of the picture, appear well-maintained and renovated, for editorial real estate resolution. Shot with a Canon EOS R5. Golden Hour lighting, editorial real estate quality."' },
+          { type: 'h2', content: 'Fase II: Propagación estética' },
+          { type: 'p', content: 'Una vez generado con éxito este cuadro ancla, se convierte en nuestra referencia central. Al extraer el ADN estilístico y lumínico de esta imagen maestra, podemos importarla junto con las demás fotos de baja calidad de la propiedad. El método consiste en aplicar la estética precisa del ancla al resto de las vistas, para que toda la galería se vea como una sola sesión fotográfica y no como una colección de renders inconexos.' },
+          {
+            type: 'synthesis',
+            raw: '/assets/blog/propagation-before.jpg',
+            ref: '/assets/blog/anchor-ref.jpg',
+            result: '/assets/blog/propagation-after.jpg',
+            label: 'El proceso de síntesis: imagen original + referencia de estilo = resultado editorial'
+          },
+          { type: 'h2', content: 'Fase III: Integración aérea del entorno' },
+          { type: 'p', content: 'Para un paquete inmobiliario completo, las grandes perspectivas aéreas son fundamentales. Una de nuestras técnicas avanzadas consiste en generar tomas de dron impecables georreferenciando con rigor capturas topográficas de Google Maps y combinándolas con nuestra firma de estilo ya definida.' },
+          {
+            type: 'aerial-integration',
+            map: '/assets/blog/aerial-raw.jpg',
+            result: '/assets/blog/aerial-result-final.jpg',
+            label: 'Traducción topográfica: del dato en bruto a la imagen inmobiliaria'
+          },
+          { type: 'callout', content: 'Si desea un desglose técnico paso a paso de este proceso, haga clic aquí para conocer nuestro tutorial especializado de mapas aéreos (próximamente).' },
+          { type: 'h2', content: 'Fase IV: Habitar los espacios con intención' },
+          { type: 'p', content: 'Para que las escenas se sientan realmente vivas, hay que incorporar presencia humana que refleje el estilo de vida del entorno. Esto requiere criterio: el perfil de las personas debe corresponder al espacio, ya sea un cowork colaborativo o un edificio residencial familiar y tranquilo.' },
+          { type: 'image', src: '/assets/blog/lifestyle.jpg', alt: 'Integración de un estilo de vida urbano diverso', caption: 'Integración consciente de personas acordes al contexto.' },
+          { type: 'p', content: 'Es clave gestionar activamente el sesgo demográfico. Los modelos generativos tienden a producir poblaciones homogéneas. Por eso, el prompt debe especificar que se busca una representación étnicamente equilibrada, que integre diversas etnias y refleje con fidelidad la realidad urbana moderna y diversa.' },
+          { type: 'h3', content: 'Llevar la visión a la práctica' },
+          { type: 'p', content: 'Aunque los conceptos de base son simples, lograr resultados editoriales consistentes y de alto nivel exige tiempo, criterio arquitectónico y un ajuste fino de parámetros. Si prefiere concentrarse en vender la propiedad mientras profesionales se encargan de la síntesis visual, nuestro equipo está listo para hacerlo.' }
         ]
       }
     }

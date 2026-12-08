@@ -7,7 +7,7 @@ interface ImprintDSGVOProps {
     type: 'impressum' | 'privacy';
 }
 
-export const ImprintDSGVO: React.FC<ImprintDSGVOProps> = ({ isDark = true, language, type }) => {
+export const ImprintDSGVO: React.FC<ImprintDSGVOProps> = ({ language, type }) => {
     useEffect(() => {
         window.scrollTo(0, 0);
     }, [type]);
@@ -22,24 +22,21 @@ export const ImprintDSGVO: React.FC<ImprintDSGVOProps> = ({ isDark = true, langu
     );
 
     return (
-        <section className={`min-h-screen pt-32 pb-24 px-6 md:px-12 lg:px-24 transition-colors duration-1000 ${isDark ? 'bg-[#030303] text-white' : 'bg-white text-black'}`}>
-            <div className="max-w-4xl mx-auto space-y-12">
+        <section className="page wrap" style={{ paddingBottom: 'var(--section)' }}>
+            <div>
                 
                 {/* Header */}
-                <div className="space-y-4">
-                    <span className="text-base md:text-base uppercase tracking-[0.6em] text-[#FF660F] font-black">
-                        {type === 'impressum' ? 'LEGAL' : 'DSGVO'}
-                    </span>
-                    <h1 className="text-4xl md:text-6xl font-heading font-light tracking-tighter">
+                <div>
+                    <h1 className="display" style={{ margin: '20px 0 clamp(40px, 5vw, 72px)' }}>
                         {type === 'impressum' ? 
-                            (language === 'de' ? <>Impressum <span className="italic text-[#FF660F]">und Angaben</span></> : <>Imprint <span className="italic text-[#FF660F]">& Legal Notice</span></>) 
+                            (language === 'de' ? <>Impressum <em>und Angaben</em></> : language === 'es' ? <>Aviso <em>legal</em></> : <>Imprint <em>& Legal Notice</em></>) 
                             : 
-                            (language === 'de' ? <>Datenschutz<span className="italic text-[#FF660F]">erklärung</span></> : <>Privacy <span className="italic text-[#FF660F]">Policy</span></>)
+                            (language === 'de' ? <>Datenschutz<em>erklärung</em></> : language === 'es' ? <>Política de <em>privacidad</em></> : <>Privacy <em>Policy</em></>)
                         }
                     </h1>
                 </div>
 
-                <div className={`prose prose-lg max-w-none ${isDark ? 'prose-invert prose-p:text-white/70 prose-headings:text-white prose-a:text-[#FF660F]' : 'prose-p:text-black/70 prose-headings:text-black prose-a:text-[#FF660F]'}`}>
+                <div className="legal">
                     
                     {type === 'impressum' && (
                         <div>
@@ -156,8 +153,11 @@ export const ImprintDSGVO: React.FC<ImprintDSGVOProps> = ({ isDark = true, langu
                                     <h3>Widerruf Ihrer Einwilligung zur Datenverarbeitung</h3>
                                     <p>Viele Datenverarbeitungsvorgänge sind nur mit Ihrer ausdrücklichen Einwilligung möglich. Sie können eine bereits erteilte Einwilligung jederzeit widerrufen. Dazu reicht eine formlose Mitteilung per E-Mail an uns. Die Rechtmäßigkeit der bis zum Widerruf erfolgten Datenverarbeitung bleibt vom Widerruf unberührt.</p>
 
-                                    <h3>FormSubmit</h3>
-                                    <p>Für unsere Kontaktformulare nutzen wir den Dienst FormSubmit. Beim Absenden eines Formulars werden die von Ihnen eingegebenen Daten (Name, E-Mail-Adresse und Nachricht) an FormSubmit übertragen und dort verarbeitet, um uns per E-Mail zuzustellen. Weitere Informationen zum Datenschutz bei FormSubmit finden Sie in deren Datenschutzerklärung.</p>
+                                    <h3>Kontaktformular (Web3Forms)</h3>
+                                    <p>Für unser Kontaktformular nutzen wir den Dienst Web3Forms. Beim Absenden werden die von Ihnen eingegebenen Daten (Name, E-Mail-Adresse, optional Unternehmen, Projektart und Nachricht) an Web3Forms übertragen und dort verarbeitet, um sie uns per E-Mail zuzustellen. Rechtsgrundlage ist Ihre Einwilligung bzw. die Anbahnung eines Vertrags (Art. 6 Abs. 1 lit. a und b DSGVO). Weitere Informationen finden Sie in der Datenschutzerklärung von Web3Forms.</p>
+
+                                    <h3>Google Analytics</h3>
+                                    <p>Nur wenn Sie im Cookie-Hinweis zustimmen, nutzen wir Google Analytics 4 (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland), um die Nutzung der Website statistisch auszuwerten. Vor Ihrer Zustimmung wird keine Verbindung zu Google aufgebaut. Rechtsgrundlage ist Ihre Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Sie können Ihre Einwilligung jederzeit über „Cookie-Einstellungen“ im Footer widerrufen.</p>
                                 </>
                             ) : (
                                 <>
@@ -176,8 +176,11 @@ export const ImprintDSGVO: React.FC<ImprintDSGVOProps> = ({ isDark = true, langu
                                     <h3>Revocation of your consent to data processing</h3>
                                     <p>Many data processing operations are only possible with your express consent. You can revoke your consent at any time. An informal message by email to us is sufficient. The legality of the data processing carried out before the revocation remains unaffected by the revocation.</p>
 
-                                    <h3>FormSubmit</h3>
-                                    <p>For our contact forms, we use the service FormSubmit. When submitting a form, the data you enter (name, email address, and message) is transmitted to FormSubmit and processed there in order to deliver it to us by email. Further information on data protection at FormSubmit can be found in their privacy policy.</p>
+                                    <h3>Contact form (Web3Forms)</h3>
+                                    <p>Our contact form uses the service Web3Forms. When you submit it, the data you enter (name, email address, optionally company, project type and message) is transmitted to Web3Forms and processed there in order to deliver it to us by email. The legal basis is your consent or pre-contractual steps (Art. 6(1)(a) and (b) GDPR). Further information can be found in the Web3Forms privacy policy.</p>
+
+                                    <h3>Google Analytics</h3>
+                                    <p>Only if you agree in the cookie notice do we use Google Analytics 4 (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland) to analyse how the website is used. No connection to Google is made before you agree. The legal basis is your consent (Art. 6(1)(a) GDPR, § 25(1) TDDDG). You can withdraw your consent at any time via "Cookie settings" in the footer.</p>
                                 </>
                             )}
                         </div>

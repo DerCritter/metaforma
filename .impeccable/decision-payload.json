@@ -1,0 +1,125 @@
+{
+  "title": "Metaforma: choose the visual world",
+  "question": "The roll assigned the Planblatt (architectural drawing sheet). Keep it, take an alternate, or re-roll.",
+  "options": [
+    {
+      "id": "assigned",
+      "label": "Planblatt",
+      "kicker": "THE ROLL",
+      "lineage": "German Bauantrag / Ausführungsplan drawing sheets with Schriftfeld",
+      "thesis": "The site is one drawing sheet: Bestand in grey, your future building in Neubau red.",
+      "palette": ["#F1EEE6", "#16171A", "#8C8F94", "#E2431B", "#E8C547"],
+      "materials": ["drafting paper", "0.13 mm hairline", "title block", "grid margin A–F / 1–8"],
+      "viewport": "A sheet frame with grid references in the margin; one huge before/after plate scrubbed by a red Schnittlinie; Schriftfeld bottom-right holds name, offer and the Anfrage button.",
+      "risk": "Can read as an engineering tool if photos stay small; the renders must own the sheet.",
+      "raised": [
+        {"from": "sd-seedbed-lobes", "raise": "Paper owns the entire page edge to edge; no drops into a dark luxury template between sections."},
+        {"from": "signals-instruments-drum-machine-step-row", "raise": "One unbroken red Schnittlinie is the page's spine: it scrubs every Bestand/Planung plate."},
+        {"from": "textiles-weave-drape-fashion-memory-quilt-atlas", "raise": "Every image carries provenance: Bestand photo vs. Visualisierung, Ort, sheet index."}
+      ],
+      "html": ".impeccable/mocks/decision/assigned.html"
+    },
+    {
+      "id": "model-pick",
+      "label": "Bauakte",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "Denkmal-Akten: manila folders, Aktenzeichen stamps, typed index cards",
+      "thesis": "Each project is a file pulled from the archive: the old photo clipped to the folder, the render stamped GENEHMIGT.",
+      "palette": ["#D9CBA8", "#1C1B19", "#B3261E", "#F4EFE3"],
+      "materials": ["manila card", "rubber stamp ink", "typewriter", "paper clip"],
+      "viewport": "An open file folder: tabbed projects across the top, typed index card left, photo/render pair clipped right.",
+      "risk": "Familiar archival look many heritage brands use; can feel dusty rather than high-end.",
+      "html": ".impeccable/mocks/decision/model-pick.html"
+    },
+    {
+      "id": "challenger-fashion",
+      "label": "Fashion flagship",
+      "verdict": "competitive",
+      "lineage": "luxury fashion house sites, printed lookbooks",
+      "thesis": "Renders presented like a lookbook: one image at a time, vast bone-white space, one monumental serif word.",
+      "palette": ["#F3F0EA", "#141414", "#E2431B"],
+      "materials": ["matte bone white", "full-bleed photography", "hairline nav"],
+      "viewport": "A single full-bleed render, one enormous word set low, hairline nav overhead.",
+      "case": "Investors respond to luxury; but it shows results without explaining the photo-to-render mechanism.",
+      "risk": "Close to what every premium real-estate site ships.",
+      "html": ".impeccable/mocks/decision/challenger-fashion.html",
+      "hero": "https://impeccable.style/worlds/cards/luxury-fashion-flagship-hero.webp"
+    },
+    {
+      "id": "challenger-seedbed",
+      "label": "Seedbed lobes",
+      "verdict": "declined",
+      "lineage": "saturated green field with floating capsules",
+      "thesis": "One colour owns the whole viewport; UI floats as pills.",
+      "palette": ["#82CC5C", "#2F3130", "#F2EFE3"],
+      "materials": ["flat vector", "white capsules"],
+      "viewport": "Green field, capsule nav, grotesque headline.",
+      "case": "Fuses poorly: heritage investors do not identify with a playful lawn.",
+      "risk": "Toy-like for a premium B2B service.",
+      "kept": "Total colour commitment: paper owns every section."
+    },
+    {
+      "id": "challenger-ikeda",
+      "label": "Datamatics",
+      "verdict": "declined",
+      "lineage": "Ryoji Ikeda data-sublime",
+      "thesis": "Black/white barcode fields and monospace data.",
+      "palette": ["#000000", "#FFFFFF"],
+      "materials": ["hairline bars", "monospace numerics"],
+      "viewport": "Barcode wall with tabular numbers.",
+      "case": "Loses both axes: no buildings, no warmth.",
+      "risk": "Cold, abstract.",
+      "kept": "Strict tabular numerics for sheet indices and coordinates."
+    },
+    {
+      "id": "challenger-drum",
+      "label": "Step sequencer",
+      "verdict": "declined",
+      "lineage": "80s drum machine step row",
+      "thesis": "A sixteen-step row as the page spine.",
+      "palette": ["#2A2A2A", "#E2431B", "#F5A623", "#F5D64C"],
+      "materials": ["silkscreen", "LED"],
+      "viewport": "Step row under a chase light.",
+      "case": "Loses both axes: musical instrument, not architecture.",
+      "risk": "Gimmick.",
+      "kept": "One unbroken line as the page's spine."
+    },
+    {
+      "id": "challenger-storm",
+      "label": "Alphabet storm",
+      "verdict": "declined",
+      "lineage": "surreal typographic weather",
+      "thesis": "Letters behave as weather.",
+      "palette": ["#FFFFFF", "#111111", "#C0C0C0"],
+      "materials": ["grotesk as matter"],
+      "viewport": "Words forming clouds and rivers.",
+      "case": "Loses both axes: the product is images, not words.",
+      "risk": "Distracts from the renders.",
+      "kept": "Monumental type that behaves structurally."
+    },
+    {
+      "id": "challenger-quilt",
+      "label": "Memory quilt",
+      "verdict": "declined",
+      "lineage": "pieced garment quilts",
+      "thesis": "Every block carries its own provenance.",
+      "palette": ["#6F8FAF", "#1A1A1A", "#C0392B"],
+      "materials": ["cloth", "stitch rule"],
+      "viewport": "Unequal patch grid.",
+      "case": "Loses both axes: domestic textile, not real estate.",
+      "risk": "Off-brand.",
+      "kept": "Provenance on every image."
+    }
+  ],
+  "reroll": { "registers": ["safer", "bolder"] },
+  "canon": true,
+  "canonCard": {
+    "label": "The category standard",
+    "thesis": "Premium arch-viz studio site: dark, full-bleed video hero, project grid, contact.",
+    "palette": ["#0A0A0A", "#FFFFFF", "#E2431B"],
+    "materials": ["full-bleed video", "clean grid", "project photography"],
+    "viewport": "Full-screen video with a centred headline and button, project cards below.",
+    "risk": "Indistinguishable from competitors; essentially today's site done cleanly."
+  },
+  "steer": true
+}
