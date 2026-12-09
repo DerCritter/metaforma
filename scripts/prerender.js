@@ -20,10 +20,12 @@ async function build() {
     const appHtml = render(url, context);
     const { helmet } = context;
 
-    // React 19 renders <title>, <meta>, <link> and JSON-LD inline; move them into <head> for crawlers.
+    // React 19 renders <title>, <meta> and <link> inline and hoists them into <head> itself on the
+    // client; move them there for crawlers. JSON-LD stays where React rendered it: React does not
+    // hoist scripts, so moving it would break hydration (and search engines read it anywhere).
     const headTags = [];
     const body = appHtml.replace(
-      /<title>[\s\S]*?<\/title>|<meta [^>]*\/?>|<link rel="(?:canonical|alternate)"[^>]*\/?>|<script type="application\/ld\+json">[\s\S]*?<\/script>/g,
+      /<title>[\s\S]*?<\/title>|<meta [^>]*\/?>|<link rel="(?:canonical|alternate)"[^>]*\/?>/g,
       (tag) => { headTags.push(tag); return ''; },
     );
     const lang = url === '/de' || url.startsWith('/de/') ? 'de' : url === '/es' || url.startsWith('/es/') ? 'es' : 'en';
