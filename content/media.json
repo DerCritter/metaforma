@@ -794,31 +794,6 @@
       ],
       "placeholder": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JYgCdACB06e3mOXN9t8LEUAD+5zvQ4ne4ATCdI4HVWiX7a80RZ9zqdtz5Qr6n2DIpOjzyXRRgR+fHZfmErUMRQDJMI3iin3Yu73rGQuTI4DCHvpJZW9odqG9LlfDhmUbEsoCLIAA="
     },
-    "process/facade-photo": {
-      "width": 1279,
-      "height": 591,
-      "avif": [
-        {
-          "w": 800,
-          "src": "/media/process/facade-photo-800.avif"
-        },
-        {
-          "w": 1279,
-          "src": "/media/process/facade-photo-1279.avif"
-        }
-      ],
-      "webp": [
-        {
-          "w": 800,
-          "src": "/media/process/facade-photo-800.webp"
-        },
-        {
-          "w": 1279,
-          "src": "/media/process/facade-photo-1279.webp"
-        }
-      ],
-      "placeholder": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAQBACdASoYAAsAPu1iqU2ppaOiMAgBMB2JZQC7ACKKiMGXi/j/W4cHIAD+k9nWD/h3AfDkGt3Y0C3QnUC4c6cKBxxbDvIVfcsuMoylRVy9wCxN2G+sA4RYHDE1VSwlEVFP/kS93NONo0HgRhxYqFnFgAA="
-    },
     "process/google-earth": {
       "width": 1280,
       "height": 790,
@@ -1322,29 +1297,29 @@
         {
           "w": 1280,
           "src": "/media/koenig-asperg-mp4-2k/koenig-asperg-mp4-4-2k-1280.mp4",
-          "bytes": 1539108
+          "bytes": 1369703
         },
         {
           "w": 1920,
           "src": "/media/koenig-asperg-mp4-2k/koenig-asperg-mp4-4-2k-1920.mp4",
-          "bytes": 3698999
+          "bytes": 3312587
         },
         {
           "w": 2560,
           "src": "/media/koenig-asperg-mp4-2k/koenig-asperg-mp4-4-2k-2560.mp4",
-          "bytes": 6174619
+          "bytes": 5728347
         }
       ],
       "portrait": {
         "w": 810,
         "h": 1440,
         "src": "/media/koenig-asperg-mp4-2k/koenig-asperg-mp4-4-2k-p810.mp4",
-        "bytes": 2521736
+        "bytes": 2011641
       },
       "poster": "/media/koenig-asperg-mp4-2k/koenig-asperg-mp4-4-2k-poster.webp",
       "width": 2560,
       "height": 1440,
-      "duration": 6.7
+      "duration": 6
     },
     "könig_asperg_mp4_2k/König_Asperg_mp4_6_2k": {
       "sources": [
