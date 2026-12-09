@@ -728,6 +728,336 @@
       ],
       "placeholder": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JZACdMoACNE9pqpZh+NgAQAD+aCspofTd+RR0Oc4+lWblxXK1H4WN5w0olwMS1BLhCMMPLn+oiM6SdKabPnUTlvPCTs7WNqwGxjJgDbQetjiY/HOe/lcTFwO57Xj+T7LLXtotXajdBh0I6iAR0/QwqxVvXIAA"
     },
+    "leipzig_leutzsch_bilder/indoor_10": {
+      "width": 2752,
+      "height": 1536,
+      "avif": [
+        {
+          "w": 800,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-10-800.avif"
+        },
+        {
+          "w": 1600,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-10-1600.avif"
+        },
+        {
+          "w": 2752,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-10-2752.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 800,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-10-800.webp"
+        },
+        {
+          "w": 1600,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-10-1600.webp"
+        },
+        {
+          "w": 2752,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-10-2752.webp"
+        }
+      ],
+      "placeholder": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAwBACdASoYAA0APu1iqU2ppaOiMAgBMB2JQBOnKAAQuCF/WGqjZTL/JAAA/eK5MxlbrpXRWUmh2Vaez3h6mNSza7OuGRiAL+S/Web5uPGRlMmgczgGCknSMmf2yRNRqEwv76T/d0vcXYVLMwOrGb2VDbEZfcRz8e/KA+9HOqsxYST6xmhAAAAA"
+    },
+    "leipzig_leutzsch_bilder/indoor_11": {
+      "width": 2752,
+      "height": 1536,
+      "avif": [
+        {
+          "w": 800,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-11-800.avif"
+        },
+        {
+          "w": 1600,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-11-1600.avif"
+        },
+        {
+          "w": 2752,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-11-2752.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 800,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-11-800.webp"
+        },
+        {
+          "w": 1600,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-11-1600.webp"
+        },
+        {
+          "w": 2752,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-11-2752.webp"
+        }
+      ],
+      "placeholder": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACwAwCdASoYAA0APu1iqk2ppaQiMAgBMB2JQBUehFdeor/5hN0QAADhHsG0sgxTVa7f9B/NkB20ajyGgqF8hP8ZYDSXQtdZO9JQlyN0CrAT0jX0+CWAWsl76pf+F2fNEkieOfgA"
+    },
+    "leipzig_leutzsch_bilder/indoor_12": {
+      "width": 2752,
+      "height": 1536,
+      "avif": [
+        {
+          "w": 800,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-12-800.avif"
+        },
+        {
+          "w": 1600,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-12-1600.avif"
+        },
+        {
+          "w": 2752,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-12-2752.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 800,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-12-800.webp"
+        },
+        {
+          "w": 1600,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-12-1600.webp"
+        },
+        {
+          "w": 2752,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-12-2752.webp"
+        }
+      ],
+      "placeholder": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABQBACdASoYAA0APu1iqU2ppaQiMAgBMB2JYgCdMoACdof27CJR+wD7xtDYAP62DdiDHvRVraM0gFL3xCRVDapYp80DOEGCNkZh7+uDfI5DM/UignUl+OGyxVXSUtw1YR8Dr6tF24SM/qtAJm5vOSP5vZfVDHCHohEoNDv8Xkm+UqTiM8i5ebboAAA="
+    },
+    "leipzig_leutzsch_bilder/indoor_7": {
+      "width": 2752,
+      "height": 1536,
+      "avif": [
+        {
+          "w": 800,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-7-800.avif"
+        },
+        {
+          "w": 1600,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-7-1600.avif"
+        },
+        {
+          "w": 2752,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-7-2752.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 800,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-7-800.webp"
+        },
+        {
+          "w": 1600,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-7-1600.webp"
+        },
+        {
+          "w": 2752,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-7-2752.webp"
+        }
+      ],
+      "placeholder": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAACwAwCdASoYAA0APu1iqU2ppaOiMAgBMB2JZAC7AB5KCO5SP8+/EAD9RA9wL3pmVuoJRWJSHIUfsSaovN3hX1fGvG7Q/dzu5O0xp301lNzswJgcuO97KJsavkmE/AH8yQwl/mu22U+ng55spHLPRfxZgAA="
+    },
+    "leipzig_leutzsch_bilder/indoor_8": {
+      "width": 2752,
+      "height": 1536,
+      "avif": [
+        {
+          "w": 800,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-8-800.avif"
+        },
+        {
+          "w": 1600,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-8-1600.avif"
+        },
+        {
+          "w": 2752,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-8-2752.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 800,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-8-800.webp"
+        },
+        {
+          "w": 1600,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-8-1600.webp"
+        },
+        {
+          "w": 2752,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-8-2752.webp"
+        }
+      ],
+      "placeholder": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBACdASoYAA0APu1iqU2ppaQiMAgBMB2JaACdMoR3Ff/gJD92ZYd6evyAAP4h2W1LmahqlbdLNEWxVOa0nzqYJGlIfmc3lzbyDRhIvDR8vdsmOUHAcde3dXjMgXr/ScLYG+CT0J0wje+MJ2uYEQr7FCvZhC02IRKvDhXX+K3Egw039pDMAYWJbc9viRkqtwAAAA=="
+    },
+    "leipzig_leutzsch_bilder/indoor_9": {
+      "width": 2752,
+      "height": 1536,
+      "avif": [
+        {
+          "w": 800,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-9-800.avif"
+        },
+        {
+          "w": 1600,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-9-1600.avif"
+        },
+        {
+          "w": 2752,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-9-2752.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 800,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-9-800.webp"
+        },
+        {
+          "w": 1600,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-9-1600.webp"
+        },
+        {
+          "w": 2752,
+          "src": "/media/leipzig-leutzsch-bilder/indoor-9-2752.webp"
+        }
+      ],
+      "placeholder": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQBACdASoYAA0APu1iqU2ppaQiMAgBMB2JYgCdMoR3ACHvSxiWX+492b6AAOAAi00aJm6pZzA3G1vuRBtjQXzWbfFQaYUYzyuy37dLuXjEJsixlbcexx0uA+vS9bVFpBFlBJ6HYOWoebdRnUpzl/ujXlqfDwAA"
+    },
+    "leipzig_leutzsch_bilder/outdoor_1": {
+      "width": 2752,
+      "height": 1536,
+      "avif": [
+        {
+          "w": 800,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-1-800.avif"
+        },
+        {
+          "w": 1600,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-1-1600.avif"
+        },
+        {
+          "w": 2752,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-1-2752.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 800,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-1-800.webp"
+        },
+        {
+          "w": 1600,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-1-1600.webp"
+        },
+        {
+          "w": 2752,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-1-2752.webp"
+        }
+      ],
+      "placeholder": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACQBACdASoYAA0APu1iqU2ppaQiMAgBMB2JZACdMoMxg0g5nyPWG93s+cXrVcAA/sV5NM7TgKVXlUNZqe8BEc7zfmU1KLYw8ByRyIuIf7dFW5/UxfYcxZNR2lXXjhs59H5Xnsu+xrTD5R+AP0l+YXa4i6Ii0Gm/SQz1c+dPAsOA3NEZ4IOGN9x6wkBFldnkGoJPC3RPeeRQ4QzeAAA="
+    },
+    "leipzig_leutzsch_bilder/outdoor_2": {
+      "width": 2752,
+      "height": 1536,
+      "avif": [
+        {
+          "w": 800,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-2-800.avif"
+        },
+        {
+          "w": 1600,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-2-1600.avif"
+        },
+        {
+          "w": 2752,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-2-2752.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 800,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-2-800.webp"
+        },
+        {
+          "w": 1600,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-2-1600.webp"
+        },
+        {
+          "w": 2752,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-2-2752.webp"
+        }
+      ],
+      "placeholder": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACwBACdASoYAA0APu1iqU2ppaOiMAgBMB2JbACdMoMjbELEHhUGE3Fg1IoZnHYAAP7HItaZ28/GiX5CIPCsFM5Y1qg4ZbhbUcQV98KCERaTcjIXT9JcL1nKR/TRvnzlBgHzI87AxBqNXLYCncm0Sv/m8PMNP2LGvrmE1Tr07NHNNVuq5fIiKbXwwzP/Bv9Ey+mlJfKz6YBGpPdjAAA="
+    },
+    "leipzig_leutzsch_bilder/outdoor_3": {
+      "width": 2752,
+      "height": 1536,
+      "avif": [
+        {
+          "w": 800,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-3-800.avif"
+        },
+        {
+          "w": 1600,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-3-1600.avif"
+        },
+        {
+          "w": 2752,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-3-2752.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 800,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-3-800.webp"
+        },
+        {
+          "w": 1600,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-3-1600.webp"
+        },
+        {
+          "w": 2752,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-3-2752.webp"
+        }
+      ],
+      "placeholder": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAABwBACdASoYAA0APu1iqU2ppaOiMAgBMB2JYgCdMoAlxQ/DdnBSsL8+kCs7gAD+t5kiZDjFZTzZTjfG5UEXxnQ5NejzOo3jy6uGMWbFcTyL5oFO89vvvSixYABPbbMM6dPX4/vCmViGPGbwCLfHLh83rw7Nc2HjY4rsk3SRi4uu5tXcPUdm81eQ/SztJ+7F6vtB+cRzqjV4op92jTRM0LvAAAA="
+    },
+    "leipzig_leutzsch_bilder/outdoor_4": {
+      "width": 2752,
+      "height": 1536,
+      "avif": [
+        {
+          "w": 800,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-4-800.avif"
+        },
+        {
+          "w": 1600,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-4-1600.avif"
+        },
+        {
+          "w": 2752,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-4-2752.avif"
+        }
+      ],
+      "webp": [
+        {
+          "w": 800,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-4-800.webp"
+        },
+        {
+          "w": 1600,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-4-1600.webp"
+        },
+        {
+          "w": 2752,
+          "src": "/media/leipzig-leutzsch-bilder/outdoor-4-2752.webp"
+        }
+      ],
+      "placeholder": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JYgCdACB06e3mOXN9t8LEUAD+5zvQ4ne4ATCdI4HVWiX7a80RZ9zqdtz5Qr6n2DIpOjzyXRRgR+fHZfmErUMRQDJMI3iin3Yu73rGQuTI4DCHvpJZW9odqG9LlfDhmUbEsoCLIAA="
+    },
     "process/facade-photo": {
       "width": 1279,
       "height": 591,
@@ -1396,6 +1726,151 @@
       "height": 1440,
       "duration": 7.9
     },
+    "leipzig_leutzsch_mp4_4k/indoor_10": {
+      "sources": [
+        {
+          "w": 1280,
+          "src": "/media/leipzig-leutzsch-mp4-4k/indoor-10-1280.mp4",
+          "bytes": 1820785
+        },
+        {
+          "w": 1920,
+          "src": "/media/leipzig-leutzsch-mp4-4k/indoor-10-1920.mp4",
+          "bytes": 5136187
+        },
+        {
+          "w": 2560,
+          "src": "/media/leipzig-leutzsch-mp4-4k/indoor-10-2560.mp4",
+          "bytes": 8253299
+        }
+      ],
+      "portrait": {
+        "w": 1216,
+        "h": 2160,
+        "src": "/media/leipzig-leutzsch-mp4-4k/indoor-10-p1216.mp4",
+        "bytes": 4677201
+      },
+      "poster": "/media/leipzig-leutzsch-mp4-4k/indoor-10-poster.webp",
+      "width": 2560,
+      "height": 1440,
+      "duration": 7.9
+    },
+    "leipzig_leutzsch_mp4_4k/indoor_12": {
+      "sources": [
+        {
+          "w": 1280,
+          "src": "/media/leipzig-leutzsch-mp4-4k/indoor-12-1280.mp4",
+          "bytes": 1974874
+        },
+        {
+          "w": 1920,
+          "src": "/media/leipzig-leutzsch-mp4-4k/indoor-12-1920.mp4",
+          "bytes": 5532484
+        },
+        {
+          "w": 2560,
+          "src": "/media/leipzig-leutzsch-mp4-4k/indoor-12-2560.mp4",
+          "bytes": 8731284
+        }
+      ],
+      "portrait": {
+        "w": 1216,
+        "h": 2160,
+        "src": "/media/leipzig-leutzsch-mp4-4k/indoor-12-p1216.mp4",
+        "bytes": 6724045
+      },
+      "poster": "/media/leipzig-leutzsch-mp4-4k/indoor-12-poster.webp",
+      "width": 2560,
+      "height": 1440,
+      "duration": 7.9
+    },
+    "leipzig_leutzsch_mp4_4k/outdoor_3": {
+      "sources": [
+        {
+          "w": 1280,
+          "src": "/media/leipzig-leutzsch-mp4-4k/outdoor-3-1280.mp4",
+          "bytes": 5567634
+        },
+        {
+          "w": 1920,
+          "src": "/media/leipzig-leutzsch-mp4-4k/outdoor-3-1920.mp4",
+          "bytes": 16747799
+        },
+        {
+          "w": 2560,
+          "src": "/media/leipzig-leutzsch-mp4-4k/outdoor-3-2560.mp4",
+          "bytes": 23132120
+        }
+      ],
+      "portrait": {
+        "w": 1216,
+        "h": 2160,
+        "src": "/media/leipzig-leutzsch-mp4-4k/outdoor-3-p1216.mp4",
+        "bytes": 13685156
+      },
+      "poster": "/media/leipzig-leutzsch-mp4-4k/outdoor-3-poster.webp",
+      "width": 2560,
+      "height": 1440,
+      "duration": 7.9
+    },
+    "leipzig_leutzsch_mp4_4k/outdoor_5": {
+      "sources": [
+        {
+          "w": 1280,
+          "src": "/media/leipzig-leutzsch-mp4-4k/outdoor-5-1280.mp4",
+          "bytes": 2029086
+        },
+        {
+          "w": 1920,
+          "src": "/media/leipzig-leutzsch-mp4-4k/outdoor-5-1920.mp4",
+          "bytes": 5083447
+        },
+        {
+          "w": 2560,
+          "src": "/media/leipzig-leutzsch-mp4-4k/outdoor-5-2560.mp4",
+          "bytes": 7809103
+        }
+      ],
+      "portrait": {
+        "w": 1216,
+        "h": 2160,
+        "src": "/media/leipzig-leutzsch-mp4-4k/outdoor-5-p1216.mp4",
+        "bytes": 5556997
+      },
+      "poster": "/media/leipzig-leutzsch-mp4-4k/outdoor-5-poster.webp",
+      "width": 2560,
+      "height": 1440,
+      "duration": 7.9
+    },
+    "leipzig_leutzsch_mp4_4k/outdoor_6": {
+      "sources": [
+        {
+          "w": 1280,
+          "src": "/media/leipzig-leutzsch-mp4-4k/outdoor-6-1280.mp4",
+          "bytes": 3013756
+        },
+        {
+          "w": 1920,
+          "src": "/media/leipzig-leutzsch-mp4-4k/outdoor-6-1920.mp4",
+          "bytes": 8359214
+        },
+        {
+          "w": 2560,
+          "src": "/media/leipzig-leutzsch-mp4-4k/outdoor-6-2560.mp4",
+          "bytes": 13094317
+        }
+      ],
+      "portrait": {
+        "w": 1216,
+        "h": 2160,
+        "src": "/media/leipzig-leutzsch-mp4-4k/outdoor-6-p1216.mp4",
+        "bytes": 9358527
+      },
+      "poster": "/media/leipzig-leutzsch-mp4-4k/outdoor-6-poster.webp",
+      "width": 2560,
+      "height": 1440,
+      "duration": 7.9
+    },
     "wuppertal_fabric/1": {
       "sources": [
         {
@@ -1592,7 +2067,7 @@
         "w": 1216,
         "h": 2160,
         "src": "/media/wuppertal-fabric/5-p1216.mp4",
-        "bytes": 8864940
+        "bytes": 9657618
       },
       "poster": "/media/wuppertal-fabric/5-poster.webp",
       "width": 2560,

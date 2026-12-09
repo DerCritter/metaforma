@@ -28,10 +28,15 @@ const VIDEO_TIERS = [
   { w: 1920, crf: 21 },
   { w: 2560, crf: 21 },
 ];
+// Cloudflare Pages serves files up to 25 MiB; keep every rendition under that with some margin.
+const MAX_BYTES = 24 * 1024 * 1024;
 // Poster time (seconds) for clips that start playing later than t=0 (see `homeStart` in content/projects.ts).
 const POSTER_AT = { 'wuppertal_fabric/4_2': 2 };
 // Seconds cut from the start of a video when it is encoded (the original stays untouched).
 // After changing a value, delete that video's files in public/media so it is encoded again.
+// Where the upright 9:16 slice is centred, as a share of the film's width (default 0.5, the middle),
+// for films whose subject sits off-centre.
+const PORTRAIT_X = { 'wuppertal_fabric/5': 0.68 };
 const TRIM_START = { 'wuppertal_fabric/1_2': 1 };
 const IMAGE_EXT = /\.(jpe?g|png|tiff?|webp)$/i;
 const VIDEO_EXT = /\.(mov|mp4|m4v|webm)$/i;
@@ -106,12 +111,17 @@ function buildVideo(file, key) {
   for (const t of tiers) {
     const out = `${base}-${t.w}.mp4`;
     written.add(out);
-    if (!fresh(out, file)) {
-      console.log(`         → ${t.w}px`);
+    if (!fresh(out, file) || fs.statSync(out).size > MAX_BYTES) {
       const trim = TRIM_START[key] ? ['-ss', String(TRIM_START[key])] : [];
-      execFileSync('ffmpeg', ['-loglevel', 'error', '-y', ...trim, '-i', file,
-        '-vf', `scale=${t.w}:-2:flags=lanczos`, '-c:v', 'libx264', '-preset', 'slow', '-crf', String(t.crf),
-        '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-g', '48', '-an', '-movflags', '+faststart', out]);
+      // Very busy films (foliage, fine ornament) can outgrow the host's per-file limit: step the
+      // quality down until the file fits.
+      for (let crf = t.crf; ; crf += 1) {
+        console.log(`         → ${t.w}px crf ${crf}`);
+        execFileSync('ffmpeg', ['-loglevel', 'error', '-y', ...trim, '-i', file,
+          '-vf', `scale=${t.w}:-2:flags=lanczos`, '-c:v', 'libx264', '-preset', 'slow', '-crf', String(crf),
+          '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-g', '48', '-an', '-movflags', '+faststart', out]);
+        if (fs.statSync(out).size <= MAX_BYTES || crf >= t.crf + 8) break;
+      }
     }
     sources.push({ w: t.w, src: url(out), bytes: fs.statSync(out).size });
   }
@@ -128,7 +138,7 @@ function buildVideo(file, key) {
     console.log(`         → ${pw}×${ph} upright`);
     const trim = TRIM_START[key] ? ['-ss', String(TRIM_START[key])] : [];
     execFileSync('ffmpeg', ['-loglevel', 'error', '-y', ...trim, '-i', file,
-      '-vf', `crop=ih*9/16:ih,scale=${pw}:${ph}:flags=lanczos`, '-c:v', 'libx264', '-preset', 'slow', '-crf', '21',
+      '-vf', `crop=ih*9/16:ih:x='min(max(iw*${PORTRAIT_X[key] ?? 0.5}-ow/2\,0)\,iw-ow)':y=0,scale=${pw}:${ph}:flags=lanczos`, '-c:v', 'libx264', '-preset', 'slow', '-crf', '21',
       '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-g', '48', '-an', '-movflags', '+faststart', pout]);
   }
   const portrait = { w: pw, h: ph, src: url(pout), bytes: fs.statSync(pout).size };
