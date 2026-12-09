@@ -15,7 +15,7 @@ export const articleCover = (a: Article): string => {
     if (b.type === 'comparison') return b.after;
     if (b.type === 'image') return b.src;
   }
-  return '/assets/og-image.jpg';
+  return '/assets/og-cover.jpg';
 };
 
 const CATEGORY: Record<'de' | 'es', Record<string, string>> = {

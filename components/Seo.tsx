@@ -17,7 +17,7 @@ interface SeoProps {
 
 const abs = (p: string) => (p.startsWith('http') ? p : `${SITE_URL}${p}`);
 
-export const Seo: React.FC<SeoProps> = ({ language, path, title, description, image = '/assets/og-image.jpg', type = 'website', jsonLd = [], noindex }) => {
+export const Seo: React.FC<SeoProps> = ({ language, path, title, description, image = '/assets/og-cover.jpg', type = 'website', jsonLd = [], noindex }) => {
   const clean = path.replace(/\/+$/, '') || '/';
   const en = alternatePath(clean, 'en');
   const de = alternatePath(clean, 'de');
@@ -40,6 +40,11 @@ export const Seo: React.FC<SeoProps> = ({ language, path, title, description, im
       <meta property="og:description" content={description} />
       <meta property="og:url" content={abs(clean)} />
       <meta property="og:image" content={abs(image)} />
+      <meta property="og:image:secure_url" content={abs(image)} />
+      <meta property="og:image:type" content={image.endsWith('.webp') ? 'image/webp' : image.endsWith('.png') ? 'image/png' : 'image/jpeg'} />
+      {image.endsWith('og-cover.jpg') && <meta property="og:image:width" content="1200" />}
+      {image.endsWith('og-cover.jpg') && <meta property="og:image:height" content="630" />}
+      <meta name="twitter:image" content={abs(image)} />
       <meta property="og:locale" content={{ en: 'en_GB', de: 'de_DE', es: 'es_CL' }[language]} />
       <meta name="twitter:card" content="summary_large_image" />
 
@@ -57,7 +62,7 @@ export const organizationLd = (language: Language) => ({
   name: 'Metaforma',
   url: SITE_URL,
   logo: `${SITE_URL}/assets/metaforma_logo_4k.svg`,
-  image: `${SITE_URL}/assets/og-image.jpg`,
+  image: `${SITE_URL}/assets/og-cover.jpg`,
   email: 'info@metaforma-ai.com',
   description:
     {
