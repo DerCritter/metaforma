@@ -142,7 +142,7 @@ export const projects: Project[] = [
       es: 'Una fábrica de ladrillo vacía se convierte en un lugar de trabajo lleno de luz. Las ventanas de acero, los pilares y la envolvente de ladrillo se conservan; llegan escritorios, cocinas y salas de reuniones.',
     },
     scope: { en: 'Exterior, interiors, scenes with people', de: 'Außen, Innenräume, Szenen mit Menschen', es: 'Exteriores, interiores, escenas con personas' },
-    cover: 'wuppertal_neue_bilder/wuppertal_outdoor_2',
+    cover: 'wuppertal_neue_bilder/wuppertal_indoor_2',
     pair: {
       before: 'wuppertal_neue_bilder/wuppertal_indoor_4_old',
       after: 'wuppertal_neue_bilder/wuppertal_indoor_5',
@@ -150,7 +150,6 @@ export const projects: Project[] = [
     },
     gallery: [
       { image: 'wuppertal_neue_bilder/wuppertal_outdoor_2', alt: { en: 'The factory along the street', de: 'Die Fabrik an der Straße', es: 'La fábrica a lo largo de la calle' } },
-      { image: 'wuppertal_neue_bilder/wuppertal_indoor_2', alt: { en: 'Kitchen and lounge under the steel windows', de: 'Küche und Lounge unter den Stahlfenstern', es: 'Cocina y lounge bajo las ventanas de acero' } },
       { image: 'wuppertal_neue_bilder/wuppertal_indoor_6', alt: { en: 'Working at the window', de: 'Arbeiten am Fenster', es: 'Trabajo junto a la ventana' } },
       { image: 'wuppertal_neue_bilder/wuppertal_indoor_3', alt: { en: 'Meeting room', de: 'Besprechungsraum', es: 'Sala de reuniones' } },
       { image: 'wuppertal_neue_bilder/wuppertal_outdoor_4', alt: { en: 'New entrance in the brick facade', de: 'Neuer Eingang in der Ziegelfassade', es: 'Nuevo acceso en la fachada de ladrillo' } },
