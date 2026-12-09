@@ -128,9 +128,10 @@ function buildVideo(file, key) {
 
   // Phones hold the film upright and see only a centre slice of it (object-fit: cover), so a
   // landscape file wastes most of its pixels there. This rendition is that slice, 9:16, at the
-  // source's full height (1216 × 2160 from 4K): as sharp as the 4K original where it is seen.
+  // source's height up to 1920 (1080 × 1920 from 4K): a phone screen's own resolution where it is seen.
   const srcH = src.streams[0].height;
-  const ph = srcH - (srcH % 2);
+  // 1920 tall is a phone screen's own height in device pixels: taller only adds bytes.
+  const ph = Math.min(1920, srcH - (srcH % 2));
   const pw = Math.round((ph * 9) / 16 / 2) * 2;
   const pout = `${base}-p${pw}.mp4`;
   written.add(pout);
@@ -138,7 +139,7 @@ function buildVideo(file, key) {
     console.log(`         → ${pw}×${ph} upright`);
     const trim = TRIM_START[key] ? ['-ss', String(TRIM_START[key])] : [];
     execFileSync('ffmpeg', ['-loglevel', 'error', '-y', ...trim, '-i', file,
-      '-vf', `crop=ih*9/16:ih:x='min(max(iw*${PORTRAIT_X[key] ?? 0.5}-ow/2\,0)\,iw-ow)':y=0,scale=${pw}:${ph}:flags=lanczos`, '-c:v', 'libx264', '-preset', 'slow', '-crf', '21',
+      '-vf', `crop=ih*9/16:ih:x='min(max(iw*${PORTRAIT_X[key] ?? 0.5}-ow/2\,0)\,iw-ow)':y=0,scale=${pw}:${ph}:flags=lanczos`, '-c:v', 'libx264', '-preset', 'slow', '-crf', '22',
       '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-g', '48', '-an', '-movflags', '+faststart', pout]);
   }
   const portrait = { w: pw, h: ph, src: url(pout), bytes: fs.statSync(pout).size };

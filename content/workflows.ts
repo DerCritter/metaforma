@@ -95,9 +95,9 @@ export const workflows: Workflow[] = [
     id: 'footprint',
     tab: { en: 'Footprint → space', de: 'Grundriss → Raum', es: 'Planta → espacio' },
     statement: {
-      en: 'From footprint to Blender model, staged with real furniture and rendered to perfection.',
-      de: 'Vom Grundriss zum Blender-Modell, eingerichtet mit echten Möbeln und perfekt gerendert.',
-      es: 'De la planta al modelo en Blender, amoblado con muebles reales y renderizado a la perfección.',
+      en: 'From footprint to a rough 3D image, staged with real furniture and rendered to perfection.',
+      de: 'Vom Grundriss zum einfachen 3D-Bild, eingerichtet mit echten Möbeln und perfekt gerendert.',
+      es: 'De la planta a una imagen 3D básica, amoblada con muebles reales y renderizada a la perfección.',
     },
     caption: {
       en: 'Real pieces, real proportions: buyers see exactly what they will live with.',
@@ -108,7 +108,7 @@ export const workflows: Workflow[] = [
     inputs: [
       // No image: the W7 footprint (König, Asperg) is drawn as walls only.
       { frame: 'plan', label: { en: 'Footprint', de: 'Grundriss', es: 'Planta' } },
-      { frame: 'blender', image: 'koenig_w7/blender_salon', label: { en: 'Blender', de: 'Blender', es: 'Blender' } },
+      { frame: 'blender', image: 'koenig_w7/blender_salon', label: { en: 'Low-quality 3D image', de: '3D-Bild in niedriger Qualität', es: 'Imagen 3D de baja calidad' } },
       {
         frame: 'products',
         products: [

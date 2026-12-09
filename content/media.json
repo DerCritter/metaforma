@@ -1220,10 +1220,10 @@
         }
       ],
       "portrait": {
-        "w": 1216,
-        "h": 2160,
-        "src": "/media/rastatt-stallungen-mp4-4k/rastatt-stallungen-mp4-4k-5-p1216.mp4",
-        "bytes": 6608726
+        "w": 1080,
+        "h": 1920,
+        "src": "/media/rastatt-stallungen-mp4-4k/rastatt-stallungen-mp4-4k-5-p1080.mp4",
+        "bytes": 4683743
       },
       "poster": "/media/rastatt-stallungen-mp4-4k/rastatt-stallungen-mp4-4k-5-poster.webp",
       "width": 2560,
@@ -1249,10 +1249,10 @@
         }
       ],
       "portrait": {
-        "w": 1216,
-        "h": 2160,
-        "src": "/media/rastatt-stallungen-mp4-4k/rastatt-stallungen-mp4-4k-7-p1216.mp4",
-        "bytes": 4809678
+        "w": 1080,
+        "h": 1920,
+        "src": "/media/rastatt-stallungen-mp4-4k/rastatt-stallungen-mp4-4k-7-p1080.mp4",
+        "bytes": 3304945
       },
       "poster": "/media/rastatt-stallungen-mp4-4k/rastatt-stallungen-mp4-4k-7-poster.webp",
       "width": 2560,
@@ -1452,10 +1452,10 @@
         }
       ],
       "portrait": {
-        "w": 1216,
-        "h": 2160,
-        "src": "/media/koenig-asperg-v2-mp4-4k/1-p1216.mp4",
-        "bytes": 5552967
+        "w": 1080,
+        "h": 1920,
+        "src": "/media/koenig-asperg-v2-mp4-4k/1-p1080.mp4",
+        "bytes": 3953766
       },
       "poster": "/media/koenig-asperg-v2-mp4-4k/1-poster.webp",
       "width": 2560,
@@ -1481,10 +1481,10 @@
         }
       ],
       "portrait": {
-        "w": 1216,
-        "h": 2160,
-        "src": "/media/leipzig-leutzsch-mp4-4k/indoor-10-p1216.mp4",
-        "bytes": 4677201
+        "w": 1080,
+        "h": 1920,
+        "src": "/media/leipzig-leutzsch-mp4-4k/indoor-10-p1080.mp4",
+        "bytes": 3193955
       },
       "poster": "/media/leipzig-leutzsch-mp4-4k/indoor-10-poster.webp",
       "width": 2560,
@@ -1510,10 +1510,10 @@
         }
       ],
       "portrait": {
-        "w": 1216,
-        "h": 2160,
-        "src": "/media/leipzig-leutzsch-mp4-4k/indoor-12-p1216.mp4",
-        "bytes": 6724045
+        "w": 1080,
+        "h": 1920,
+        "src": "/media/leipzig-leutzsch-mp4-4k/indoor-12-p1080.mp4",
+        "bytes": 4751317
       },
       "poster": "/media/leipzig-leutzsch-mp4-4k/indoor-12-poster.webp",
       "width": 2560,
@@ -1539,10 +1539,10 @@
         }
       ],
       "portrait": {
-        "w": 1216,
-        "h": 2160,
-        "src": "/media/leipzig-leutzsch-mp4-4k/outdoor-3-p1216.mp4",
-        "bytes": 13685156
+        "w": 1080,
+        "h": 1920,
+        "src": "/media/leipzig-leutzsch-mp4-4k/outdoor-3-p1080.mp4",
+        "bytes": 9938930
       },
       "poster": "/media/leipzig-leutzsch-mp4-4k/outdoor-3-poster.webp",
       "width": 2560,
@@ -1568,10 +1568,10 @@
         }
       ],
       "portrait": {
-        "w": 1216,
-        "h": 2160,
-        "src": "/media/leipzig-leutzsch-mp4-4k/outdoor-5-p1216.mp4",
-        "bytes": 5556997
+        "w": 1080,
+        "h": 1920,
+        "src": "/media/leipzig-leutzsch-mp4-4k/outdoor-5-p1080.mp4",
+        "bytes": 3940443
       },
       "poster": "/media/leipzig-leutzsch-mp4-4k/outdoor-5-poster.webp",
       "width": 2560,
@@ -1597,10 +1597,10 @@
         }
       ],
       "portrait": {
-        "w": 1216,
-        "h": 2160,
-        "src": "/media/leipzig-leutzsch-mp4-4k/outdoor-6-p1216.mp4",
-        "bytes": 9358527
+        "w": 1080,
+        "h": 1920,
+        "src": "/media/leipzig-leutzsch-mp4-4k/outdoor-6-p1080.mp4",
+        "bytes": 6820772
       },
       "poster": "/media/leipzig-leutzsch-mp4-4k/outdoor-6-poster.webp",
       "width": 2560,
@@ -1626,10 +1626,10 @@
         }
       ],
       "portrait": {
-        "w": 1216,
-        "h": 2160,
-        "src": "/media/wuppertal-fabric/1-p1216.mp4",
-        "bytes": 9301454
+        "w": 1080,
+        "h": 1920,
+        "src": "/media/wuppertal-fabric/1-p1080.mp4",
+        "bytes": 6952276
       },
       "poster": "/media/wuppertal-fabric/1-poster.webp",
       "width": 2560,
@@ -1655,10 +1655,10 @@
         }
       ],
       "portrait": {
-        "w": 1216,
-        "h": 2160,
-        "src": "/media/wuppertal-fabric/1-2-p1216.mp4",
-        "bytes": 7810744
+        "w": 1080,
+        "h": 1920,
+        "src": "/media/wuppertal-fabric/1-2-p1080.mp4",
+        "bytes": 5845272
       },
       "poster": "/media/wuppertal-fabric/1-2-poster.webp",
       "width": 2560,
@@ -1684,10 +1684,10 @@
         }
       ],
       "portrait": {
-        "w": 1216,
-        "h": 2160,
-        "src": "/media/wuppertal-fabric/2-p1216.mp4",
-        "bytes": 10648342
+        "w": 1080,
+        "h": 1920,
+        "src": "/media/wuppertal-fabric/2-p1080.mp4",
+        "bytes": 7812247
       },
       "poster": "/media/wuppertal-fabric/2-poster.webp",
       "width": 2560,
@@ -1713,10 +1713,10 @@
         }
       ],
       "portrait": {
-        "w": 1216,
-        "h": 2160,
-        "src": "/media/wuppertal-fabric/3-p1216.mp4",
-        "bytes": 8224714
+        "w": 1080,
+        "h": 1920,
+        "src": "/media/wuppertal-fabric/3-p1080.mp4",
+        "bytes": 5783876
       },
       "poster": "/media/wuppertal-fabric/3-poster.webp",
       "width": 2560,
@@ -1742,10 +1742,10 @@
         }
       ],
       "portrait": {
-        "w": 1216,
-        "h": 2160,
-        "src": "/media/wuppertal-fabric/4-p1216.mp4",
-        "bytes": 5982136
+        "w": 1080,
+        "h": 1920,
+        "src": "/media/wuppertal-fabric/4-p1080.mp4",
+        "bytes": 4317275
       },
       "poster": "/media/wuppertal-fabric/4-poster.webp",
       "width": 2560,
@@ -1771,10 +1771,10 @@
         }
       ],
       "portrait": {
-        "w": 1216,
-        "h": 2160,
-        "src": "/media/wuppertal-fabric/4-2-p1216.mp4",
-        "bytes": 6697518
+        "w": 1080,
+        "h": 1920,
+        "src": "/media/wuppertal-fabric/4-2-p1080.mp4",
+        "bytes": 4703470
       },
       "poster": "/media/wuppertal-fabric/4-2-poster.webp",
       "width": 2560,
@@ -1800,10 +1800,10 @@
         }
       ],
       "portrait": {
-        "w": 1216,
-        "h": 2160,
-        "src": "/media/wuppertal-fabric/5-p1216.mp4",
-        "bytes": 9657618
+        "w": 1080,
+        "h": 1920,
+        "src": "/media/wuppertal-fabric/5-p1080.mp4",
+        "bytes": 7172439
       },
       "poster": "/media/wuppertal-fabric/5-poster.webp",
       "width": 2560,

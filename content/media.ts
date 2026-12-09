@@ -61,8 +61,11 @@ export const pickSource = (v: VideoEntry, cssWidth: number, upright = false) => 
   const type = nav?.connection?.effectiveType ?? '';
   const slow = nav?.connection?.saveData || /2g/.test(type);
   if (slow) return v.sources[0].src;
-  const dpr = typeof window !== 'undefined' ? Math.min(window.devicePixelRatio || 1, 3) : 1;
-  const need = cssWidth * dpr * 0.9; // file pixels across the whole film
+  // Film is always moving and softly graded: past 1.5 file pixels per CSS pixel the eye sees no gain,
+  // and a file a little under the screen's pixel count (0.8) is upscaled invisibly. A retina laptop
+  // gets the 1920 file instead of the 2560 one (about 40 % lighter).
+  const dpr = typeof window !== 'undefined' ? Math.min(window.devicePixelRatio || 1, 1.5) : 1;
+  const need = cssWidth * dpr * 0.8; // file pixels across the whole film
   // Candidates as [file pixels across the whole film, bytes, src]. The 9:16 slice is cut at the
   // film's full height, so it is as sharp as a whole-film file that is as wide as that height × the film's ratio.
   const cands: [number, number, string][] = v.sources.map((s) => [s.w, s.bytes, s.src]);

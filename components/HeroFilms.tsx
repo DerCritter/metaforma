@@ -83,14 +83,16 @@ export const HeroFilms: React.FC<HeroFilmsProps> = ({ films, label, pauseLabel, 
     else v.play().catch(() => {});
   }, [active, paused, srcs]);
 
-  // Preload the next film once the current one is playing; advance before it ends.
+  // Fetch the next film halfway through the current one (in time for the crossfade, but not for
+  // a visitor who scrolls on at once); advance before it ends.
   useEffect(() => {
     const v = vids.current[active];
     if (!v) return;
     const next = (active + 1) % films.length;
-    const onPlaying = () => { setReady(true); load(next); };
+    const onPlaying = () => setReady(true);
     const onTime = () => {
       if (switching.current || !v.duration) return;
+      if (v.currentTime >= v.duration * 0.4) load(next);
       if (v.currentTime >= v.duration - FADE) goTo(next);
     };
     const onEnded = () => goTo(next);
