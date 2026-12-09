@@ -4,7 +4,7 @@ const en = {
   meta: {
     homeTitle: 'Metaforma — AI Architectural Renders for High-End Real Estate',
     homeDescription:
-      'AI-driven architectural renders and films for heritage conversions, new developments and real-furniture staging. A studio in Berlin and Santiago de Chile for high-end real estate in Germany, Austria, Switzerland and Chile.',
+      'AI-driven architectural renders and films for heritage conversions and new developments. A studio in Berlin and Santiago de Chile for high-end real estate in Germany and Chile.',
     contactTitle: 'Start a project — Metaforma',
     contactDescription: 'Send a photo of your building and tell us what it will become. Metaforma, Berlin and Santiago de Chile.',
     projectsTitle: 'Projects — Metaforma',
@@ -157,7 +157,7 @@ const de: Dictionary = {
   meta: {
     homeTitle: 'Metaforma — KI-Architekturvisualisierung für High-End-Immobilien',
     homeDescription:
-      'KI-gestützte Architekturvisualisierungen und Filme für Denkmalumnutzung, Neubauprojekte und Staging mit echten Möbeln. Ein Studio in Berlin und Santiago de Chile für High-End-Immobilien in Deutschland, Österreich, der Schweiz und Chile.',
+      'KI-gestützte Architekturvisualisierungen und Filme für Denkmalumnutzung und Neubauprojekte. Ein Studio in Berlin und Santiago de Chile für High-End-Immobilien in Deutschland und Chile.',
     contactTitle: 'Projekt anfragen — Metaforma',
     contactDescription: 'Schicken Sie uns ein Foto Ihres Gebäudes und erzählen Sie, was daraus werden soll. Metaforma, Berlin und Santiago de Chile.',
     projectsTitle: 'Projekte — Metaforma',
@@ -308,7 +308,7 @@ const es: Dictionary = {
   meta: {
     homeTitle: 'Metaforma — Renders arquitectónicos con IA para el mercado inmobiliario de alto nivel',
     homeDescription:
-      'Renders y videos arquitectónicos con IA para reconversiones patrimoniales, nuevos desarrollos y home staging con muebles reales. Un estudio en Berlín y Santiago de Chile para el mercado inmobiliario de alto nivel en Alemania, Austria, Suiza y Chile.',
+      'Renders y videos arquitectónicos con IA para reconversiones patrimoniales y nuevos desarrollos. Un estudio en Berlín y Santiago de Chile para el mercado inmobiliario de alto nivel en Alemania y Chile.',
     contactTitle: 'Iniciar proyecto — Metaforma',
     contactDescription: 'Envíenos una foto de su propiedad y cuéntenos en qué se convertirá. Metaforma, Berlín y Santiago de Chile.',
     projectsTitle: 'Proyectos — Metaforma',
