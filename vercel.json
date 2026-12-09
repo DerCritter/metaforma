@@ -1,15 +1,35 @@
 {
+  "git": {
+    "deploymentEnabled": false
+  },
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/de/privacy", "destination": "/de/datenschutz", "permanent": true },
-    { "source": "/de/", "destination": "/de", "permanent": true },
-    { "source": "/es/", "destination": "/es", "permanent": true }
+    {
+      "source": "/de/privacy",
+      "destination": "/de/datenschutz",
+      "permanent": true
+    },
+    {
+      "source": "/de/",
+      "destination": "/de",
+      "permanent": true
+    },
+    {
+      "source": "/es/",
+      "destination": "/es",
+      "permanent": true
+    }
   ],
   "headers": [
     {
       "source": "/assets/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     }
   ]
 }
