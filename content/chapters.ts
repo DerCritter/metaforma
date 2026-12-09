@@ -24,13 +24,14 @@ export interface Chapter {
 
 /**
  * The woman doing yoga in the converted factory (Fabrik am Fluss), right after the hero; it
- * crossfades with the couple walking past the house in Asperg (König), in a loop.
+ * crossfades with the couple walking past the house in Asperg (König) and the woman stepping
+ * out of the car at the villa in Leipzig, in a loop.
  */
 export const YOGA: Chapter & { project: string } = {
   id: 'yoga',
   kicker: { en: 'Riverside factory · Wuppertal', de: 'Fabrik am Fluss · Wuppertal', es: 'Fábrica junto al río · Wuppertal' },
   title: { en: 'Places people <em>live in.</em>', de: 'Orte, an denen man <em>lebt.</em>', es: 'Espacios que <em>se habitan.</em>' },
-  films: ['wuppertal_fabric/4_2', 'könig_asperg_mp4_2k/König_Asperg_mp4_4_2k'],
+  films: ['wuppertal_fabric/4_2', 'könig_asperg_mp4_2k/König_Asperg_mp4_4_2k', 'leipzig_leutzsch_mp4_4k/outdoor_5'],
   starts: { 'wuppertal_fabric/4_2': 2 },
   project: 'fabrik-am-fluss-wuppertal',
 };

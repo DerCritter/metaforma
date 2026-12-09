@@ -31,6 +31,7 @@ export interface Project {
 /** Hero slideshow on the home page, in order. */
 export const HERO_FILMS = [
   'wuppertal_fabric/1_2',
+  'leipzig_leutzsch_mp4_4k/outdoor_3',
   'wuppertal_fabric/3',
   'Rastatt_Stallungen_mp4_4k/Rastatt_Stallungen_mp4_4k_5',
 ];
@@ -155,32 +156,6 @@ export const projects: Project[] = [
       { image: 'wuppertal_neue_bilder/wuppertal_outdoor_4', alt: { en: 'New entrance in the brick facade', de: 'Neuer Eingang in der Ziegelfassade', es: 'Nuevo acceso en la fachada de ladrillo' } },
       { image: 'wuppertal_neue_bilder/wuppertal_indoor_1', alt: { en: 'Lounge', de: 'Lounge', es: 'Lounge' } },
       { image: 'wuppertal_neue_bilder/wuppertal_outdoor_3', alt: { en: 'Facade', de: 'Fassade', es: 'Fachada' } },
-    ],
-  },
-  {
-    slug: 'haus-mit-glasanbau-nrw',
-    location: 'NRW',
-    category: { en: 'Existing · interior', de: 'Bestand · Innenraum', es: 'Existente · interior' },
-    title: { en: 'House with glazed extension', de: 'Haus mit Glasanbau', es: 'Casa con ampliación vidriada' },
-    summary: {
-      en: 'Empty rooms behind a new glazed extension, furnished and lit for a winter evening — the same space, shown as somewhere to live.',
-      de: 'Leere Räume hinter einem neuen verglasten Anbau, eingerichtet und beleuchtet für einen Winterabend – derselbe Raum, gezeigt als Ort zum Wohnen.',
-      es: 'Espacios vacíos tras una nueva ampliación vidriada, amoblados e iluminados para una tarde de invierno: el mismo espacio, mostrado como un lugar para vivir.',
-    },
-    scope: { en: 'Virtual staging, exterior, scenes with people', de: 'Virtual Staging, Außen, Szenen mit Menschen', es: 'Home staging virtual, exteriores, escenas con personas' },
-    cover: 'engel_volkers_beispiel/volkers_Nordrhein_Westfalen_outdoor_2',
-    pair: {
-      before: 'engel_volkers_beispiel/volkers_Nordrhein_Westfalen_indoor_4_old',
-      after: 'engel_volkers_beispiel/volkers_Nordrhein_Westfalen_indoor_5',
-      caption: { en: 'Living room', de: 'Wohnraum', es: 'Living' },
-    },
-    gallery: [
-      { image: 'engel_volkers_beispiel/volkers_Nordrhein_Westfalen_outdoor_2', alt: { en: 'House and extension at dusk', de: 'Haus und Anbau in der Dämmerung', es: 'Casa y ampliación al atardecer' } },
-      { image: 'engel_volkers_beispiel/volkers_Nordrhein_Westfalen_indoor_1', alt: { en: 'Kitchen with island', de: 'Küche mit Kochinsel', es: 'Cocina con isla' } },
-      { image: 'engel_volkers_beispiel/volkers_Nordrhein_Westfalen_indoor_2', alt: { en: 'Bedroom under the roof beams', de: 'Schlafzimmer unter den Dachbalken', es: 'Dormitorio bajo las vigas del techo' } },
-      { image: 'engel_volkers_beispiel/volkers_Nordrhein_Westfalen_outdoor_4', alt: { en: 'The house in the snowy garden', de: 'Das Haus im verschneiten Garten', es: 'La casa en el jardín nevado' } },
-      { image: 'engel_volkers_beispiel/volkers_Nordrhein_Westfalen_indoor_3', alt: { en: 'Evening with friends', de: 'Abend mit Freunden', es: 'Una tarde con amigos' } },
-      { image: 'engel_volkers_beispiel/volkers_Nordrhein_Westfalen_outdoor_5', alt: { en: 'Glazed corner of the extension', de: 'Verglaste Ecke des Anbaus', es: 'Esquina vidriada de la ampliación' } },
     ],
   },
 ];
