@@ -41,7 +41,7 @@ export const Seo: React.FC<SeoProps> = ({ language, path, title, description, im
       <meta property="og:url" content={abs(clean)} />
       <meta property="og:image" content={abs(image)} />
       <meta property="og:image:secure_url" content={abs(image)} />
-      <meta property="og:image:type" content={image.endsWith('.webp') ? 'image/webp' : image.endsWith('.png') ? 'image/png' : 'image/jpeg'} />
+      <meta property="og:image:type" content={/\.webp(\?|$)/.test(image) ? 'image/webp' : /\.png(\?|$)/.test(image) ? 'image/png' : 'image/jpeg'} />
       {image.endsWith('og-cover.jpg') && <meta property="og:image:width" content="1200" />}
       {image.endsWith('og-cover.jpg') && <meta property="og:image:height" content="630" />}
       <meta name="twitter:image" content={abs(image)} />

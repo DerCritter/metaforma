@@ -54,7 +54,9 @@ const slug = (key) => key.split('/').map((part) => part.toLowerCase()
   .normalize('NFD').replace(/[̀-ͯ]/g, '')
   .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')).join('/');
 const fresh = (out, src) => fs.existsSync(out) && fs.statSync(out).mtimeMs >= fs.statSync(src).mtimeMs;
-const url = (abs) => '/' + path.relative(path.join(root, 'public'), abs).replace(/\\/g, '/');
+const plainUrl = (abs) => '/' + path.relative(path.join(root, 'public'), abs).replace(/\\/g, '/');
+// A version from the file's mtime, so a re-encoded file gets a new URL and no cache serves the old one.
+const url = (abs) => `${plainUrl(abs)}?v=${Math.round(fs.statSync(abs).mtimeMs / 1000).toString(36)}`;
 
 // The site's source; a media key is "used" if it appears in it as a quoted string.
 const source = [...walk(path.join(root, 'content')), ...walk(path.join(root, 'components'))]
