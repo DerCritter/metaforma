@@ -1132,39 +1132,6 @@
         }
       ],
       "placeholder": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAQBACdASoYAA0APu1kqk4ppaQiMAgBMB2JQBOmUAA1g1bXQ0Omj+26gAD+2f9Pta4+56yOjxX9GTKm0Gi6LQldgHJSWJt3/kc/fmbnCc8CpT9meO3Q5eI2ud6mLe4iR2rd6CoiX+V8W517baXtjGDBSy6iwri9/6vbqH7muXiIRkmJYYQQbykUOydaoqTykf8hUw0y3ZAAAA=="
-    },
-    "wuppertal_neue_bilder/wuppertal_outdoor_7": {
-      "width": 2752,
-      "height": 1536,
-      "avif": [
-        {
-          "w": 800,
-          "src": "/media/wuppertal-neue-bilder/wuppertal-outdoor-7-800.avif"
-        },
-        {
-          "w": 1600,
-          "src": "/media/wuppertal-neue-bilder/wuppertal-outdoor-7-1600.avif"
-        },
-        {
-          "w": 2752,
-          "src": "/media/wuppertal-neue-bilder/wuppertal-outdoor-7-2752.avif"
-        }
-      ],
-      "webp": [
-        {
-          "w": 800,
-          "src": "/media/wuppertal-neue-bilder/wuppertal-outdoor-7-800.webp"
-        },
-        {
-          "w": 1600,
-          "src": "/media/wuppertal-neue-bilder/wuppertal-outdoor-7-1600.webp"
-        },
-        {
-          "w": 2752,
-          "src": "/media/wuppertal-neue-bilder/wuppertal-outdoor-7-2752.webp"
-        }
-      ],
-      "placeholder": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAQBACdASoYAA0APu1iqU2ppaOiMAgBMB2JZACdIBgDF9M7we7wurm7IAD+5boOVOj3Jae17XWWoPvRGG0SvdVb31fXi8m4k5Qo/73cF3V8lfoB2uNc6IkdEmsAkNUoK9Nj96HU0kTpvuoAp4mtQ8v9YgrkZNmIJ1xS0Jhp1YDyFnbk1O2Ch1ff2k22wiK0X2AAAA=="
     }
   },
   "videos": {
@@ -1599,6 +1566,35 @@
         "bytes": 6697518
       },
       "poster": "/media/wuppertal-fabric/4-2-poster.webp",
+      "width": 2560,
+      "height": 1440,
+      "duration": 7.9
+    },
+    "wuppertal_fabric/5": {
+      "sources": [
+        {
+          "w": 1280,
+          "src": "/media/wuppertal-fabric/5-1280.mp4",
+          "bytes": 4933007
+        },
+        {
+          "w": 1920,
+          "src": "/media/wuppertal-fabric/5-1920.mp4",
+          "bytes": 12307180
+        },
+        {
+          "w": 2560,
+          "src": "/media/wuppertal-fabric/5-2560.mp4",
+          "bytes": 18197301
+        }
+      ],
+      "portrait": {
+        "w": 1216,
+        "h": 2160,
+        "src": "/media/wuppertal-fabric/5-p1216.mp4",
+        "bytes": 8864940
+      },
+      "poster": "/media/wuppertal-fabric/5-poster.webp",
       "width": 2560,
       "height": 1440,
       "duration": 7.9

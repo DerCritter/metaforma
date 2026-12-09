@@ -4,9 +4,9 @@ const en = {
   meta: {
     homeTitle: 'Metaforma — AI Architectural Renders for High-End Real Estate',
     homeDescription:
-      'AI-driven architectural renders and films for heritage conversions, new developments and real-furniture staging. A studio in Berlin and Viña del Mar for high-end real estate in Germany, Austria, Switzerland and Chile.',
+      'AI-driven architectural renders and films for heritage conversions, new developments and real-furniture staging. A studio in Berlin and Santiago de Chile for high-end real estate in Germany, Austria, Switzerland and Chile.',
     contactTitle: 'Start a project — Metaforma',
-    contactDescription: 'Send a photo of your building and tell us what it will become. Metaforma, Berlin and Viña del Mar.',
+    contactDescription: 'Send a photo of your building and tell us what it will become. Metaforma, Berlin and Santiago de Chile.',
     projectsTitle: 'Projects — Metaforma',
     projectsDescription: 'Heritage buildings, conversions and new homes, photographed as they stand and rendered by Metaforma as they will be lived in.',
     journalTitle: 'Journal — Metaforma',
@@ -130,7 +130,7 @@ const en = {
     all: 'All projects',
   },
   footer: {
-    studio: 'AI-driven architectural renders for heritage and new developments. Studios in Berlin, Germany, and Viña del Mar, Chile.',
+    studio: 'AI-driven architectural renders for heritage and new developments. Studios in Berlin, Germany, and Santiago de Chile, Chile.',
     site: 'Site',
     contact: 'Contact',
     legal: 'Legal',
@@ -157,9 +157,9 @@ const de: Dictionary = {
   meta: {
     homeTitle: 'Metaforma — KI-Architekturvisualisierung für High-End-Immobilien',
     homeDescription:
-      'KI-gestützte Architekturvisualisierungen und Filme für Denkmalumnutzung, Neubauprojekte und Staging mit echten Möbeln. Ein Studio in Berlin und Viña del Mar für High-End-Immobilien in Deutschland, Österreich, der Schweiz und Chile.',
+      'KI-gestützte Architekturvisualisierungen und Filme für Denkmalumnutzung, Neubauprojekte und Staging mit echten Möbeln. Ein Studio in Berlin und Santiago de Chile für High-End-Immobilien in Deutschland, Österreich, der Schweiz und Chile.',
     contactTitle: 'Projekt anfragen — Metaforma',
-    contactDescription: 'Schicken Sie uns ein Foto Ihres Gebäudes und erzählen Sie, was daraus werden soll. Metaforma, Berlin und Viña del Mar.',
+    contactDescription: 'Schicken Sie uns ein Foto Ihres Gebäudes und erzählen Sie, was daraus werden soll. Metaforma, Berlin und Santiago de Chile.',
     projectsTitle: 'Projekte — Metaforma',
     projectsDescription: 'Denkmal, Umnutzung und Neubau, fotografiert, wie sie heute stehen, und von Metaforma so gerendert, wie man darin leben wird.',
     journalTitle: 'Journal — Metaforma',
@@ -283,7 +283,7 @@ const de: Dictionary = {
     all: 'Alle Projekte',
   },
   footer: {
-    studio: 'KI-gestützte Architekturvisualisierung für Denkmal und Neubau. Studios in Berlin und Viña del Mar, Chile.',
+    studio: 'KI-gestützte Architekturvisualisierung für Denkmal und Neubau. Studios in Berlin und Santiago de Chile, Chile.',
     site: 'Seite',
     contact: 'Kontakt',
     legal: 'Rechtliches',
@@ -308,9 +308,9 @@ const es: Dictionary = {
   meta: {
     homeTitle: 'Metaforma — Renders arquitectónicos con IA para el mercado inmobiliario de alto nivel',
     homeDescription:
-      'Renders y videos arquitectónicos con IA para reconversiones patrimoniales, nuevos desarrollos y home staging con muebles reales. Un estudio en Berlín y Viña del Mar para el mercado inmobiliario de alto nivel en Alemania, Austria, Suiza y Chile.',
+      'Renders y videos arquitectónicos con IA para reconversiones patrimoniales, nuevos desarrollos y home staging con muebles reales. Un estudio en Berlín y Santiago de Chile para el mercado inmobiliario de alto nivel en Alemania, Austria, Suiza y Chile.',
     contactTitle: 'Iniciar proyecto — Metaforma',
-    contactDescription: 'Envíenos una foto de su propiedad y cuéntenos en qué se convertirá. Metaforma, Berlín y Viña del Mar.',
+    contactDescription: 'Envíenos una foto de su propiedad y cuéntenos en qué se convertirá. Metaforma, Berlín y Santiago de Chile.',
     projectsTitle: 'Proyectos — Metaforma',
     projectsDescription: 'Edificios patrimoniales, reconversiones y viviendas nuevas, fotografiados tal como están y renderizados por Metaforma tal como se habitarán.',
     journalTitle: 'Journal — Metaforma',
@@ -434,7 +434,7 @@ const es: Dictionary = {
     all: 'Todos los proyectos',
   },
   footer: {
-    studio: 'Renders arquitectónicos con IA para patrimonio y nuevos desarrollos. Estudios en Berlín, Alemania, y Viña del Mar, Chile.',
+    studio: 'Renders arquitectónicos con IA para patrimonio y nuevos desarrollos. Estudios en Berlín, Alemania, y Santiago de Chile, Chile.',
     site: 'Sitio',
     contact: 'Contacto',
     legal: 'Legal',

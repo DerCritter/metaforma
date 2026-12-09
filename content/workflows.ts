@@ -69,7 +69,7 @@ export const workflows: Workflow[] = [
       { frame: 'map', image: 'process/google-earth', label: { en: 'Google Earth', de: 'Google Earth', es: 'Google Earth' } },
       { frame: 'phone', image: 'process/facade-photo', label: { en: 'Phone photo', de: 'Handyfoto', es: 'Celular' } },
     ],
-    result: 'wuppertal_fabric/2',
+    result: 'wuppertal_fabric/5',
   },
   {
     id: 'renovate',

@@ -29,3 +29,4 @@ dist-ssr
 # Web versions of the media live on Cloudflare R2 (npm run media:upload), not in git.
 /public/media/
 .impeccable/review/
+.wrangler/

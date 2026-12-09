@@ -24,8 +24,7 @@ export const Footer: React.FC<{ language: Language; dark?: boolean }> = ({ langu
       <div className="footer__col">
         <span className="label label--mute">{t.footer.contact}</span>
         <a href="mailto:info@metaforma-ai.com">info@metaforma-ai.com</a>
-        <span style={{ opacity: 0.75 }}>Frank-Zappa-Straße 161<br />12681 Berlin</span>
-        <span style={{ opacity: 0.75 }}>Viña del Mar, Chile</span>
+        <span style={{ opacity: 0.75 }}>Frank-Zappa-Straße 161<br />12681 Berlin<br />{language === 'de' ? 'Deutschland' : language === 'es' ? 'Alemania' : 'Germany'}</span>
         <Link to={paths.contact[language]}>{t.nav.inquiry}</Link>
       </div>
       <div className="footer__col">
@@ -37,7 +36,7 @@ export const Footer: React.FC<{ language: Language; dark?: boolean }> = ({ langu
       <img className="footer__mark" src="/assets/metaforma_logo_4k.svg" alt="" aria-hidden="true" width={280} height={55} loading="lazy" />
       <div className="footer__base">
         <span>© {new Date().getFullYear()} Metaforma · Daniel Boubet</span>
-        <span>{language === 'es' ? 'Berlín' : 'Berlin'} · Viña del Mar</span>
+        <span>{language === 'es' ? 'Berlín' : 'Berlin'} – Santiago de Chile</span>
       </div>
     </footer>
   );

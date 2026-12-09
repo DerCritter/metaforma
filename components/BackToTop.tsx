@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Language, translations } from '../translations';
-import { scrollToTarget } from './SmoothScroll';
+import { cutTo } from './SmoothScroll';
 
 /** A round button, bottom right, once the reader is past the story; glides back to the top. */
 export const BackToTop: React.FC<{ language: Language }> = ({ language }) => {
@@ -17,24 +17,7 @@ export const BackToTop: React.FC<{ language: Language }> = ({ language }) => {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
   const label = translations[language].nav.top;
-  // A cut, not a ride: scrolling back through the whole story plays every scene backwards at speed.
-  // The page fades to black, jumps to the top unseen, and the hero fades back in.
-  const toTop = () => {
-    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduce) { scrollToTarget(0, true, { through: true }); return; }
-    const curtain = document.createElement('div');
-    curtain.className = 'page-curtain';
-    document.body.appendChild(curtain);
-    curtain.getBoundingClientRect(); // start from transparent
-    curtain.dataset.on = 'true';
-    window.setTimeout(() => {
-      scrollToTarget(0, true, { through: true });
-      window.setTimeout(() => {
-        curtain.dataset.on = 'false';
-        window.setTimeout(() => curtain.remove(), 700);
-      }, 120);
-    }, 420);
-  };
+  const toTop = () => cutTo(0);
   return (
     <button
       type="button"

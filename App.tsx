@@ -1,6 +1,6 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useRef } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
-import { SmoothScroll, scrollToTarget } from './components/SmoothScroll';
+import { SmoothScroll, scrollToTarget, cutTo } from './components/SmoothScroll';
 import { Language, languageOf } from './translations';
 import { Nav } from './components/Nav';
 import { Footer } from './components/Footer';
@@ -28,21 +28,35 @@ const Legal: React.FC<{ language: Language; path: string; type: 'impressum' | 'p
   );
 };
 
-/** Scroll to the top on page change, or to the #anchor when one is given. */
+/**
+ * Scroll to the top on page change, or to the #anchor when one is given (every click, even a repeat).
+ * On the same page the jump is a cut through black, so the story does not race past;
+ * arriving from another page it lands there directly.
+ */
 const ScrollManager: React.FC = () => {
-  const { pathname, hash } = useLocation();
+  const { pathname, hash, key } = useLocation();
+  const lastPath = useRef<string | null>(null);
   useEffect(() => {
-    if (hash) {
-      const id = decodeURIComponent(hash.slice(1));
-      const t = window.setTimeout(() => {
-        const el = document.getElementById(id);
-        if (!el) return;
-        scrollToTarget(el);
-      }, 60);
-      return () => window.clearTimeout(t);
-    }
-    scrollToTarget(0, true);
-  }, [pathname, hash]);
+    const samePage = lastPath.current === pathname;
+    lastPath.current = pathname;
+    if (!hash) { scrollToTarget(0, true); return; }
+    const id = decodeURIComponent(hash.slice(1));
+    let tries = 0;
+    let t = 0;
+    let last = NaN;
+    const go = () => {
+      const el = document.getElementById(id);
+      if (!el) { if (++tries < 40) t = window.setTimeout(go, 50); return; }
+      const top = Math.round(el.getBoundingClientRect().top + window.scrollY);
+      // A page that just mounted still grows (the story measures its length after the first paint):
+      // wait until the anchor holds still before jumping, or it lands short.
+      if (!samePage && top !== last && ++tries < 40) { last = top; t = window.setTimeout(go, 100); return; }
+      if (samePage && Math.abs(top - window.scrollY) > window.innerHeight * 1.5) cutTo(top);
+      else scrollToTarget(top, !samePage, { through: true });
+    };
+    t = window.setTimeout(go, samePage ? 0 : 80);
+    return () => window.clearTimeout(t);
+  }, [pathname, hash, key]);
   return null;
 };
 

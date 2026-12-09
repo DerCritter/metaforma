@@ -46,6 +46,9 @@ export const endPassing = () => { passing = false; };
 export const scrollToTarget = (target: number | HTMLElement, immediate = false, opts: ScrollOptions = {}) => {
   if (lenis) {
     if (opts.through) passing = true;
+    // Lenis caps targets at the page height it last measured: after a page change that can still be
+    // the previous (shorter) page, and the jump would stop short.
+    lenis.resize();
     lenis.scrollTo(target, {
       immediate, force: true,
       ...(opts.duration ? { duration: opts.duration, easing: opts.easing } : {}),
@@ -56,6 +59,27 @@ export const scrollToTarget = (target: number | HTMLElement, immediate = false, 
   if (typeof target === 'number') window.scrollTo({ top: target, behavior: immediate ? 'auto' : 'smooth' });
   else target.scrollIntoView();
   opts.onComplete?.();
+};
+
+/**
+ * A cut, not a ride: for long jumps (back to top, menu anchors) scrolling would play every story
+ * scene at speed. The page fades to black, jumps unseen, and fades back in.
+ */
+export const cutTo = (top: number) => {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) { scrollToTarget(top, true, { through: true }); return; }
+  const curtain = document.createElement('div');
+  curtain.className = 'page-curtain';
+  document.body.appendChild(curtain);
+  curtain.getBoundingClientRect(); // start from transparent
+  curtain.dataset.on = 'true';
+  window.setTimeout(() => {
+    scrollToTarget(top, true, { through: true });
+    window.setTimeout(() => {
+      curtain.dataset.on = 'false';
+      window.setTimeout(() => curtain.remove(), 700);
+    }, 120);
+  }, 420);
 };
 
 export const SmoothScroll: React.FC = () => {

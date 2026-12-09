@@ -61,9 +61,9 @@ export const organizationLd = (language: Language) => ({
   email: 'info@metaforma-ai.com',
   description:
     {
-      en: 'Photorealistic architectural visualisation for heritage, existing and new-build projects, from studios in Berlin and Viña del Mar.',
-      de: 'Fotorealistische Architekturvisualisierung für Denkmal, Bestand und Neubau, aus Studios in Berlin und Viña del Mar.',
-      es: 'Visualización arquitectónica fotorrealista para patrimonio, edificios existentes y obra nueva, desde estudios en Berlín y Viña del Mar.',
+      en: 'Photorealistic architectural visualisation for heritage, existing and new-build projects, from studios in Berlin and Santiago de Chile.',
+      de: 'Fotorealistische Architekturvisualisierung für Denkmal, Bestand und Neubau, aus Studios in Berlin und Santiago de Chile.',
+      es: 'Visualización arquitectónica fotorrealista para patrimonio, edificios existentes y obra nueva, desde estudios en Berlín y Santiago de Chile.',
     }[language],
   founder: { '@type': 'Person', name: 'Daniel Boubet' },
   address: {
@@ -75,7 +75,7 @@ export const organizationLd = (language: Language) => ({
   },
   location: [
     { '@type': 'Place', name: 'Metaforma Berlin', address: { '@type': 'PostalAddress', addressLocality: 'Berlin', addressCountry: 'DE' } },
-    { '@type': 'Place', name: 'Metaforma Viña del Mar', address: { '@type': 'PostalAddress', addressLocality: 'Viña del Mar', addressRegion: 'Valparaíso', addressCountry: 'CL' } },
+    { '@type': 'Place', name: 'Metaforma Santiago de Chile', address: { '@type': 'PostalAddress', addressLocality: 'Santiago', addressRegion: 'Región Metropolitana', addressCountry: 'CL' } },
   ],
   areaServed: ['DE', 'AT', 'CH', 'CL'],
   knowsLanguage: ['de', 'en', 'es'],

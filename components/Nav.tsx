@@ -54,11 +54,13 @@ export const Nav: React.FC<{ language: Language }> = ({ language }) => {
     { to: paths.journal[language], label: t.journal },
   ];
 
+  // A language picked here is remembered, so the home page stops following the browser's language.
+  const remember = (l: Language) => () => { document.cookie = `lang=${l}; path=/; max-age=31536000; samesite=lax`; };
   const langSwitch = (
     <div className="lang" aria-label="Language">
-      <Link to={alternatePath(pathname, 'de')} hrefLang="de" lang="de" aria-current={language === 'de'}>DE</Link>
-      <Link to={alternatePath(pathname, 'en')} hrefLang="en" lang="en" aria-current={language === 'en'}>EN</Link>
-      <Link to={alternatePath(pathname, 'es')} hrefLang="es" lang="es" aria-current={language === 'es'}>ES</Link>
+      <Link to={alternatePath(pathname, 'de')} onClick={remember('de')} hrefLang="de" lang="de" aria-current={language === 'de'}>DE</Link>
+      <Link to={alternatePath(pathname, 'en')} onClick={remember('en')} hrefLang="en" lang="en" aria-current={language === 'en'}>EN</Link>
+      <Link to={alternatePath(pathname, 'es')} onClick={remember('es')} hrefLang="es" lang="es" aria-current={language === 'es'}>ES</Link>
     </div>
   );
 
