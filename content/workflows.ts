@@ -65,9 +65,8 @@ export const workflows: Workflow[] = [
     },
     action: { en: 'reimagine', de: 'neu denken', es: 'reimaginar' },
     inputs: [
-      { frame: 'print', image: 'process/raw-before', label: { en: 'Site photo', de: 'Foto vor Ort', es: 'Terreno' } },
       { frame: 'map', image: 'process/google-earth', label: { en: 'Google Earth', de: 'Google Earth', es: 'Google Earth' } },
-      { frame: 'phone', image: 'process/facade-photo', label: { en: 'Phone photo', de: 'Handyfoto', es: 'Celular' } },
+      { frame: 'phone', image: 'process/raw-before', label: { en: 'Site photo', de: 'Foto vor Ort', es: 'Foto del lugar' } },
     ],
     result: 'wuppertal_fabric/5',
   },

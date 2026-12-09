@@ -24,7 +24,7 @@ const AXIS = 56;
 const WIDE: Record<1 | 2 | 3, Layout> = {
   1: { cards: [{ x: 26, y: AXIS, r: -2, w: 28 }], node: [52, AXIS], out: { cx: 77, cy: AXIS, w: 32 } },
   2: {
-    cards: [{ x: 20, y: 38, r: -3, w: 22 }, { x: 36, y: 68, r: 2, w: 20 }],
+    cards: [{ x: 18, y: 40, r: -2, w: 24 }, { x: 38, y: 62, r: 2, w: 24 }],
     node: [52, AXIS], out: { cx: 77, cy: AXIS, w: 32 },
   },
   3: {
@@ -60,7 +60,9 @@ const RATIO: Record<WorkflowInput['frame'], [number, number]> = {
  * w is the widest the card may be (% of width).
  */
 type TallSlot = { x: number; t: number; b: number; w: number; r: number };
-const TALL_SLOTS: { phone: TallSlot[]; other: TallSlot[] } = {
+const TALL_SLOTS: { pair: TallSlot[]; phone: TallSlot[]; other: TallSlot[] } = {
+  // two sources side by side, using the whole band
+  pair: [{ x: 29, t: 0, b: 100, w: 46, r: -2 }, { x: 74, t: 0, b: 100, w: 34, r: 2 }],
   // site photo and Google Earth side by side, the phone below
   phone: [{ x: 27, t: 0, b: 48, w: 44, r: -2 }, { x: 73, t: 0, b: 48, w: 44, r: 2 }, { x: 50, t: 48, b: 100, w: 32, r: 1 }],
   // footprint and Blender side by side, the furniture below
@@ -76,10 +78,10 @@ const tallLayout = (L: Layout, inputs: WorkflowInput[], [W, H]: [number, number]
   // second beat: the action word at the centre of the screen; the film grows out of that point to full screen
   const node: [number, number] = [50, 50];
   const out = { cx: 50, cy: 50, w: 0.1 };
-  if (inputs.length !== 3) return { ...L, node, out };
+  if (inputs.length < 2) return { ...L, node, out };
 
   // first beat: the cards
-  const slots = inputs.some((i) => i.frame === 'phone') ? TALL_SLOTS.phone : TALL_SLOTS.other;
+  const slots = inputs.length === 2 ? TALL_SLOTS.pair : inputs.some((i) => i.frame === 'phone') ? TALL_SLOTS.phone : TALL_SLOTS.other;
   const cards = slots.map((sl, i) => {
     const [ratio, bar] = RATIO[inputs[i].frame];
     const top = BAND_TOP + (band * sl.t) / 100;
